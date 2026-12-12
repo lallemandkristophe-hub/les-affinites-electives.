@@ -1,4 +1,195 @@
 {
-  "summary": "La première gazette est en préparation. Aucun événement n’est publié avant vérification.",
-  "events": []
+  "updated": "2026-12-12",
+  "summary": "Édition nº 1 — 12 décembre 2026. Cinq incontournables : Rodin selon Rilke, Mary Cassatt, Mahler par Alan Gilbert, Penn & Fashion et C’est beau de Nathalie Sarraute. Découverte : La Boîte à Pépites le 15 décembre. Dernière chance : Le Suicidé avant le 27 décembre. Escapades : Fontainebleau et Vienne. Dossier — Apprendre à regarder : Rilke rencontre Rodin en 1902 et découvre une discipline de l’observation qui nourrit sa poésie. Le passage de la matière au langage invite à relire les Nouveaux Poèmes, notamment Torse archaïque d’Apollon (1908). Œuvre de la semaine : Le Penseur de Rodin. Lectures : Auguste Rodin et Lettres à un jeune poète, de Rilke. Sélection non exhaustive vérifiée sur les programmes institutionnels le 12 décembre ; disponibilité des billets et ouvertures de billetterie non confirmées. Aucun événement de cinéma retenu dans cette première collecte.",
+  "events": [
+    {
+      "date": "2026-12-13",
+      "category": "Musique",
+      "title": "Martha Argerich, Lahav Shani",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "18 h. Beethoven et Bruckner.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Musique",
+      "title": "La Boîte à Pépites",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "20 h. Répertoire de compositrices à redécouvrir.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "2026-12-15 – 2027-04-18",
+      "category": "Expositions",
+      "title": "Rodin selon Rilke",
+      "venue": "Musée Rodin",
+      "city": "Paris",
+      "description": "Dialogue entre sculpture et poésie. Plein tarif 14 €.",
+      "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "Musique",
+      "title": "Mahler : Symphonie nº 6",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "Alan Gilbert, Joshua Bell et Orchestre de Paris ; Bruch et Mahler.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "Musique",
+      "title": "Mahler : Symphonie nº 6",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "Seconde représentation du programme Bruch et Mahler.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "2026-12-18 – 2027-03-22",
+      "category": "Théâtre",
+      "title": "L’École de danse",
+      "venue": "Salle Richelieu",
+      "city": "Paris",
+      "description": "Goldoni, mise en scène Clément Hervieu-Léger.",
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+    },
+    {
+      "date": "Jusqu’au 2026-12-27",
+      "category": "Théâtre",
+      "title": "Le Suicidé",
+      "venue": "Salle Richelieu",
+      "city": "Paris",
+      "description": "Nicolaï Erdman, mise en scène Stéphane Varupenne.",
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+    },
+    {
+      "date": "Jusqu’au 2027-01-03",
+      "category": "Théâtre",
+      "title": "Résurrection",
+      "venue": "Théâtre du Vieux-Colombier",
+      "city": "Paris",
+      "description": "Leïla Slimani adapte Tolstoï.",
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+    },
+    {
+      "date": "Jusqu’au 2027-01-10",
+      "category": "Expositions",
+      "title": "Erna Rosenstein",
+      "venue": "Belvédère inférieur",
+      "city": "Vienne",
+      "description": "On the Other Side of Silence.",
+      "url": "https://www.belvedere.at/en/current-exhibitions"
+    },
+    {
+      "date": "Jusqu’au 2027-01-14",
+      "category": "Théâtre",
+      "title": "C’est beau",
+      "venue": "Studio-Théâtre",
+      "city": "Paris",
+      "description": "Nathalie Sarraute, mise en scène Clément Hervieu-Léger.",
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+    },
+    {
+      "date": "2027-01-15",
+      "category": "Musique",
+      "title": "Éclats John Adams (1)",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "20 h. Simon Rattle et London Symphony Orchestra.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "2027-01-16",
+      "category": "Musique",
+      "title": "Éclats John Adams (2)",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "20 h. Simon Rattle, London Symphony Orchestra et Víkingur Ólafsson.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "2027-01-17",
+      "category": "Musique",
+      "title": "Les Pêcheurs de perles",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "16 h. Opéra de Bizet en concert.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "Jusqu’au 2027-01-17",
+      "category": "Expositions",
+      "title": "Penn & Fashion",
+      "venue": "Maison européenne de la photographie",
+      "city": "Paris",
+      "description": "La photographie de mode d’Irving Penn, entre composition et dépouillement.",
+      "url": "https://www.mep-fr.org/event/penn-fashion/"
+    },
+    {
+      "date": "2027-01-22 – 2027-01-24",
+      "category": "Musique",
+      "title": "Pierre Henry 100",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "Centenaire du pionnier de la musique concrète.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "Jusqu’au 2027-01-25",
+      "category": "Expositions",
+      "title": "Marie-Antoinette et Louis XVI à Fontainebleau",
+      "venue": "Château de Fontainebleau",
+      "city": "Fontainebleau",
+      "description": "Arts décoratifs et intimité royale ; billet du château.",
+      "url": "https://www.chateaudefontainebleau.fr/exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-vivre/"
+    },
+    {
+      "date": "Jusqu’au 2027-01-27",
+      "category": "Théâtre",
+      "title": "Ruy Blas",
+      "venue": "Salle Richelieu",
+      "city": "Paris",
+      "description": "Victor Hugo, mise en scène Julie Duclos.",
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+    },
+    {
+      "date": "Jusqu’au 2027-01-31",
+      "category": "Expositions",
+      "title": "Mary Cassatt. L’indépendante",
+      "venue": "Musée d’Orsay",
+      "city": "Paris",
+      "description": "Rétrospective du centenaire de la mort de la peintre.",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/mary-cassatt-lindependante"
+    },
+    {
+      "date": "Jusqu’au 2027-01-31",
+      "category": "Expositions",
+      "title": "Erika Giovanna Klien",
+      "venue": "Belvédère inférieur",
+      "city": "Vienne",
+      "description": "All Is Movement : une invitation à explorer le cinétisme viennois.",
+      "url": "https://www.belvedere.at/en/current-exhibitions"
+    },
+    {
+      "date": "2027-02-25",
+      "category": "Musique",
+      "title": "Elias de Mendelssohn",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "Oratorio romantique.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "date": "2027-02-26",
+      "category": "Musique",
+      "title": "Elias de Mendelssohn",
+      "venue": "Philharmonie de Paris",
+      "city": "Paris",
+      "description": "Seconde représentation.",
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    }
+  ]
 }
