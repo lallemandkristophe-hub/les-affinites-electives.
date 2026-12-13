@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "summary": "Édition nº 1 — 12 décembre 2026. Cinq incontournables : Rodin selon Rilke, Mary Cassatt, Mahler par Alan Gilbert, Penn & Fashion et C’est beau de Nathalie Sarraute. Découverte : La Boîte à Pépites le 15 décembre. Dernière chance : Le Suicidé avant le 27 décembre. Escapades : Fontainebleau et Vienne. Dossier — Apprendre à regarder : Rilke rencontre Rodin en 1902 et découvre une discipline de l’observation qui nourrit sa poésie. Le passage de la matière au langage invite à relire les Nouveaux Poèmes, notamment Torse archaïque d’Apollon (1908). Œuvre de la semaine : Le Penseur de Rodin. Lectures : Auguste Rodin et Lettres à un jeune poète, de Rilke. Sélection non exhaustive vérifiée sur les programmes institutionnels le 12 décembre ; disponibilité des billets et ouvertures de billetterie non confirmées. Aucun événement de cinéma retenu dans cette première collecte.",
+  "updated": "2026-12-13",
+  "summary": "De Paris à Londres, John Adams approche de ses 80 ans. Le 10 janvier, Simon Rattle dirige Harmonielehre au Barbican. Les 15 et 16 janvier, la Philharmonie de Paris lui consacre deux soirées. À Bruxelles, les décors de théâtre de Jean Brusselmans ouvrent un autre passage entre les arts.",
   "events": [
     {
       "date": "2026-12-13",
@@ -9,7 +9,9 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "18 h. Beethoven et Bruckner.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/activite/concert-symphonique/29230-rotterdam-philharmonic-orchestra-lahav-shani?itemId=145559",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/LIxzSi4u/uploads/images/Martha-Argerich-by-Eduardus-Lee.jpg",
+      "credit": "Eduardus Lee"
     },
     {
       "date": "2026-12-15",
@@ -18,7 +20,9 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "20 h. Répertoire de compositrices à redécouvrir.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/activite/concert/29373-la-boite-pepites",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/414YZxTu/uploads/images/6b19441681ef9_boiteapepites.jpg",
+      "credit": "Presse"
     },
     {
       "date": "2026-12-15 – 2027-04-18",
@@ -27,7 +31,9 @@
       "venue": "Musée Rodin",
       "city": "Paris",
       "description": "Dialogue entre sculpture et poésie. Plein tarif 14 €.",
-      "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke"
+      "url": "https://www.musee-rodin.fr/musee/expositions/rodin-selon-rilke",
+      "image": "https://www.musee-rodin.fr/sites/default/files/styles/diaporama_mav_0_5/public/2026-11/261028_mr_expo_rodin_selon_rilke_banniere_site_1600x730.jpg?itok=h-T3LXte",
+      "credit": "Musée Rodin"
     },
     {
       "date": "2026-12-16",
@@ -35,8 +41,10 @@
       "title": "Mahler : Symphonie nº 6",
       "venue": "Philharmonie de Paris",
       "city": "Paris",
-      "description": "Alan Gilbert, Joshua Bell et Orchestre de Paris ; Bruch et Mahler.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "description": "Alan Gilbert, Joshua Bell et Orchestre de Paris ; Bruch et Mahler. Annoncé complet.",
+      "url": "https://philharmoniedeparis.fr/fr/activite/concert-symphonique/29626-orchestre-de-paris-alan-gilbert",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/yr02cf6W/uploads/images/69a802862a8de_Joshua-Bell-by-Phillip-Knott.jpg",
+      "credit": "Phillip Knott"
     },
     {
       "date": "2026-12-17",
@@ -44,14 +52,16 @@
       "title": "Mahler : Symphonie nº 6",
       "venue": "Philharmonie de Paris",
       "city": "Paris",
-      "description": "Seconde représentation du programme Bruch et Mahler.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "description": "Seconde représentation du programme Bruch et Mahler. Annoncé complet.",
+      "url": "https://philharmoniedeparis.fr/fr/activite/concert-symphonique/29626-orchestre-de-paris-alan-gilbert",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/3jXiLRyv/uploads/images/69a8011554712_Alan-Gilbert-by-Peter-Hundert.jpg",
+      "credit": "Peter Hundert"
     },
     {
       "date": "2026-12-18 – 2027-03-22",
       "category": "Théâtre",
       "title": "L’École de danse",
-      "venue": "Salle Richelieu",
+      "venue": "Comédie-Française · Salle Richelieu",
       "city": "Paris",
       "description": "Goldoni, mise en scène Clément Hervieu-Léger.",
       "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
@@ -60,19 +70,23 @@
       "date": "Jusqu’au 2026-12-27",
       "category": "Théâtre",
       "title": "Le Suicidé",
-      "venue": "Salle Richelieu",
+      "venue": "Comédie-Française · Salle Richelieu",
       "city": "Paris",
       "description": "Nicolaï Erdman, mise en scène Stéphane Varupenne.",
-      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596",
+      "image": "https://www.comedie-francaise.fr/sites/default/files/styles/420x600/public/2026-11/cover%20le%20suicide%CC%81.png.webp?itok=Ld6nAcg2",
+      "credit": "Comédie-Française · Salle Richelieu"
     },
     {
       "date": "Jusqu’au 2027-01-03",
       "category": "Théâtre",
       "title": "Résurrection",
-      "venue": "Théâtre du Vieux-Colombier",
+      "venue": "Comédie-Française · Théâtre du Vieux-Colombier",
       "city": "Paris",
       "description": "Leïla Slimani adapte Tolstoï.",
-      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596",
+      "image": "https://www.comedie-francaise.fr/sites/default/files/styles/420x600/public/2026-10/cover%20reussrection.png.webp?itok=xmyGB0UF",
+      "credit": "Comédie-Française · Théâtre du Vieux-Colombier"
     },
     {
       "date": "Jusqu’au 2027-01-10",
@@ -81,16 +95,20 @@
       "venue": "Belvédère inférieur",
       "city": "Vienne",
       "description": "On the Other Side of Silence.",
-      "url": "https://www.belvedere.at/en/current-exhibitions"
+      "url": "https://www.belvedere.at/en/current-exhibitions",
+      "image": "https://www.belvedere.at/sites/default/files/styles/teaser_exposition_overview_1x/public/2025-10/Erna%20Rosenstein_Die%20Verbrennung%20der%20Hexe_Spalenie%20czarownicy_1966_Zach%C4%99ta%20%E2%80%93%20National%20Gallery%20of%20Art%20Warsaw.jpg.webp?itok=1nc5uqhk",
+      "credit": "Belvédère inférieur"
     },
     {
       "date": "Jusqu’au 2027-01-14",
       "category": "Théâtre",
       "title": "C’est beau",
-      "venue": "Studio-Théâtre",
+      "venue": "Comédie-Française · Studio-Théâtre",
       "city": "Paris",
       "description": "Nathalie Sarraute, mise en scène Clément Hervieu-Léger.",
-      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596",
+      "image": "https://www.comedie-francaise.fr/sites/default/files/styles/420x600/public/2026-11/cover%20c%27est%20beau.png.webp?itok=aaXsa8Oo ; rewritten summary of https://www.comedie-francaise.fr/sites/default/files/styles/420x600/public/2026-11/cover%20c'est%20beau.png.webp?itok=aaXsa8Oo",
+      "credit": "Comédie-Française · Studio-Théâtre"
     },
     {
       "date": "2027-01-15",
@@ -99,7 +117,9 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "20 h. Simon Rattle et London Symphony Orchestra.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/E5iMQUSZ/uploads/images/John-Adams-by-Deborah-L-O-Grady.jpg",
+      "credit": "Deborah L. O’Grady"
     },
     {
       "date": "2027-01-16",
@@ -108,7 +128,9 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "20 h. Simon Rattle, London Symphony Orchestra et Víkingur Ólafsson.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/E5iMQUSZ/uploads/images/John-Adams-by-Deborah-L-O-Grady.jpg",
+      "credit": "Deborah L. O’Grady"
     },
     {
       "date": "2027-01-17",
@@ -117,7 +139,9 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "16 h. Opéra de Bizet en concert.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/activite/opera-en-concert/29298-georges-bizet-les-pecheurs-de-perles",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/5g4gDilP/uploads/images/Orchestre-National-de-Lille-by-ONL.jpg",
+      "credit": "ONL"
     },
     {
       "date": "Jusqu’au 2027-01-17",
@@ -126,7 +150,9 @@
       "venue": "Maison européenne de la photographie",
       "city": "Paris",
       "description": "La photographie de mode d’Irving Penn, entre composition et dépouillement.",
-      "url": "https://www.mep-fr.org/event/penn-fashion/"
+      "url": "https://www.mep-fr.org/event/penn-fashion/",
+      "image": "https://www.mep-fr.org/wp-content/thumbnails/uploads/2026/07/naomi-sims-in-scarf-scaled-tt-width-2534-height-2560-bgcolor-ffffff-lazyload-1.jpeg",
+      "credit": "Maison européenne de la photographie"
     },
     {
       "date": "2027-01-22 – 2027-01-24",
@@ -135,7 +161,9 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "Centenaire du pionnier de la musique concrète.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/activite/concert/29353-nuit-pierre-henry",
+      "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/3oKhcekP/uploads/images/Pierre-Henry-by-Anne-Selders.jpg",
+      "credit": "Anne Selders"
     },
     {
       "date": "Jusqu’au 2027-01-25",
@@ -144,16 +172,19 @@
       "venue": "Château de Fontainebleau",
       "city": "Fontainebleau",
       "description": "Arts décoratifs et intimité royale ; billet du château.",
-      "url": "https://www.chateaudefontainebleau.fr/exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-vivre/"
+      "url": "https://www.chateaudefontainebleau.fr/exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-vivre/",
+      "image": "https://www.chateaudefontainebleau.fr/wp-content/uploads/2026/03/www.chateaudefontainebleau.fr-exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-vivre-mep12-marie-antoinette-affiche-a3-page-0001-724x1024.jpg.webp"
     },
     {
       "date": "Jusqu’au 2027-01-27",
       "category": "Théâtre",
       "title": "Ruy Blas",
-      "venue": "Salle Richelieu",
+      "venue": "Comédie-Française · Salle Richelieu",
       "city": "Paris",
       "description": "Victor Hugo, mise en scène Julie Duclos.",
-      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596"
+      "url": "https://www.comedie-francaise.fr/2026-2027?current_events=1&sort_bef_combine=field_date_range_ASC&type%5B596%5D=596",
+      "image": "https://www.comedie-francaise.fr/sites/default/files/styles/420x600/public/2026-10/cover%20ruy%20blas.png.webp?itok=KdNJRUYY",
+      "credit": "Comédie-Française · Salle Richelieu"
     },
     {
       "date": "Jusqu’au 2027-01-31",
@@ -162,7 +193,9 @@
       "venue": "Musée d’Orsay",
       "city": "Paris",
       "description": "Rétrospective du centenaire de la mort de la peintre.",
-      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/mary-cassatt-lindependante"
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/mary-cassatt-lindependante",
+      "image": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/ntf1cy2hq8ecn0g.jpg",
+      "credit": "Musée d’Orsay, dist. GrandPalaisRmn"
     },
     {
       "date": "Jusqu’au 2027-01-31",
@@ -171,7 +204,9 @@
       "venue": "Belvédère inférieur",
       "city": "Vienne",
       "description": "All Is Movement : une invitation à explorer le cinétisme viennois.",
-      "url": "https://www.belvedere.at/en/current-exhibitions"
+      "url": "https://www.belvedere.at/en/current-exhibitions",
+      "image": "https://www.belvedere.at/sites/default/files/styles/teaser_exposition_overview_1x/public/2026-07/Ex_53805_EGK_Bird_Wings_c1939_Todres_frame_3_H5A2127.jpg.webp?itok=kGzwe9Wr",
+      "credit": "Belvédère inférieur"
     },
     {
       "date": "2027-02-25",
@@ -190,6 +225,204 @@
       "city": "Paris",
       "description": "Seconde représentation.",
       "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+    },
+    {
+      "city": "Londres",
+      "date": "2027-01-10",
+      "title": "John Adams at 80",
+      "venue": "Barbican",
+      "description": "19 h · Simon Rattle dirige le London Symphony Orchestra dans Frenzy, un extrait de The Gospel According to the Other Mary et Harmonielehre.",
+      "category": "Musique",
+      "url": "https://www.lso.co.uk/seasons/2026-27-season/",
+      "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-61.jpg?gravity=&resize=16%2C10 ; rewritten summary of https://images.lso.co.uk/uploads/2026/03/Untitled-design-61.jpg?gravity=&resize=16,10",
+      "credit": "Mark Allan"
+    },
+    {
+      "city": "Londres",
+      "date": "Jusqu’au 2027-01-13",
+      "title": "Cloud 9",
+      "venue": "National Theatre · Lyttelton",
+      "description": "Caryl Churchill fait passer une famille de l’époque victorienne au Londres des années 1970.",
+      "category": "Théâtre",
+      "url": "https://images.nationaltheatre.org.uk/uploads/2026/11/Press-Release-Cloud-9-Production-Images-09.11.2026.pdf#page=2"
+    },
+    {
+      "city": "Londres",
+      "date": "Jusqu’au 2027-01-31",
+      "title": "Renoir and Love",
+      "venue": "National Gallery",
+      "description": "Les rencontres amoureuses et les loisirs parisiens dans la peinture de Renoir.",
+      "category": "Expositions",
+      "url": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love/"
+    },
+    {
+      "city": "Bruxelles",
+      "date": "2027-01-03",
+      "title": "New Year’s Glow",
+      "venue": "Bozar",
+      "description": "11 h et 15 h · Tine Thing Helseth à la trompette avec le Belgian National Orchestra.",
+      "category": "Musique",
+      "url": "https://www.bozar.be/fr/calendrier/belgian-national-orchestra-seal-thing-helseth",
+      "image": "https://www.bozar.be/sites/default/files/styles/image_event_hero_mobile/public/media/images/False_203.jpg?h=e845b32d&itok=SKcKyNNy",
+      "credit": "Anna Julia Granberg"
+    },
+    {
+      "city": "Bruxelles",
+      "date": "2027-01-08 – 2027-01-15",
+      "title": "Barber Shop Chronicles",
+      "venue": "Théâtre National Wallonie-Bruxelles",
+      "description": "Une pièce d’Inua Ellams mise en scène par Junior Mthombeni et Michael De Cock.",
+      "category": "Théâtre",
+      "url": "https://www.theatrenational.be/fr/program/"
+    },
+    {
+      "city": "Bruxelles",
+      "date": "Jusqu’au 2027-01-31",
+      "title": "Jean Brusselmans",
+      "venue": "Bozar",
+      "description": "Des natures mortes aux décors imaginés pour Erwartung de Schönberg en 1936.",
+      "category": "Expositions",
+      "url": "https://www.bozar.be/fr/calendrier/jean-brusselmans",
+      "image": "https://www.bozar.be/sites/default/files/styles/image_event_hero_mobile_no_crop/public/media/images/jean%20brusselmans%20still%20life.jpg?itok=-qMY1pEY",
+      "credit": "Hugo Maertens · KMSKA"
+    },
+    {
+      "city": "Amsterdam",
+      "date": "2027-01-11",
+      "title": "Amsterdam Sinfonietta & Huub van der Lubbe",
+      "venue": "Concertgebouw",
+      "description": "20 h 15 · Le chanteur néerlandais retrouve les cordes de l’Amsterdam Sinfonietta.",
+      "category": "Musique",
+      "url": "https://www.concertgebouw.nl/concerten/45838790-amsterdam-sinfonietta-huub-van-der-lubbe",
+      "image": "https://d35w1qwxagl33g.cloudfront.net/production/_1560x750_crop_center-center_none/Huub-van-der-Lubbe-c-Bob-Bronshoff.png?stamp=2603301112&tag=xs",
+      "credit": "Bob Bronshoff"
+    },
+    {
+      "city": "Amsterdam",
+      "date": "2027-01-23 – 2027-01-24",
+      "title": "Siddhartha",
+      "venue": "Internationaal Theater Amsterdam · Rabozaal",
+      "description": "Lisaboa Houbrechts adapte Hermann Hesse sur une musique de Caroline Shaw.",
+      "category": "Théâtre",
+      "url": "https://ita.nl/nl/voorstellingen/siddhartha",
+      "image": "https://media.ita.nl/media/presszvde0195.jpg?guid=49418448-1b72-4f72-af53-b8d78800a620&height=400&width=400",
+      "credit": "Kurt Van der Elst"
+    },
+    {
+      "city": "Amsterdam",
+      "date": "Jusqu’au 2027-01-17",
+      "title": "Willem de Kooning at work",
+      "venue": "Rijksmuseum",
+      "description": "Un siècle après son départ pour New York, retour sur les dessins de Willem de Kooning.",
+      "category": "Expositions",
+      "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/willem-de-kooning-at-work",
+      "image": "https://www.rijksmuseum.nl/assets/f429e5a9-a6c5-4fc9-a79b-6ac944124dab?c=72212e05762a58bbb89aefae46e1f49edc94389a4caefdbb21915398057fde7d&fx=1713&fy=121&h=1080&w=1920",
+      "credit": "Rijksmuseum"
+    },
+    {
+      "city": "Berlin",
+      "date": "2027-01-13",
+      "title": "Mendelssohn · María Dueñas",
+      "venue": "Philharmonie Berlin",
+      "description": "20 h · Christian Thielemann dirige la Staatskapelle Berlin. María Dueñas joue le Concerto en ré mineur pour violon et cordes.",
+      "category": "Musique",
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57313/"
+    },
+    {
+      "city": "Berlin",
+      "date": "2026-12-20",
+      "title": "Jeder stirbt für sich allein",
+      "venue": "Deutsches Theater",
+      "description": "18 h · Seul dans Berlin, d’après Hans Fallada, mis en scène par Jette Steckel.",
+      "category": "Théâtre",
+      "url": "https://www.deutschestheater.de/programm/produktionen/jeder-stirbt-fuer-sich-allein",
+      "image": "https://www.deutschestheater.de/fileadmin/_processed_/3/e/csm_DT_Jeder_16zu9_dc21cde496.jpg",
+      "credit": "Deutsches Theater"
+    },
+    {
+      "city": "Berlin",
+      "date": "Jusqu’au 2027-02-01",
+      "title": "Rubens, Jordaens, van Dyck",
+      "venue": "Kupferstichkabinett",
+      "description": "Les maîtres flamands à travers leurs dessins.",
+      "category": "Expositions",
+      "url": "https://shop.smb.museum/de/ausstellungen/"
+    },
+    {
+      "city": "Vienne",
+      "date": "2027-01-01",
+      "title": "Concert du Nouvel An",
+      "venue": "Musikverein · Grande Salle",
+      "description": "11 h 15 · Tugan Sokhiev dirige les Wiener Philharmoniker.",
+      "category": "Musique",
+      "url": "https://spielplan.musikverein.at/spielplan?month=2027-01"
+    },
+    {
+      "city": "Vienne",
+      "date": "2026-12-13",
+      "title": "Lysistrata",
+      "venue": "Burgtheater · Kasino",
+      "description": "19 h · Comédie d’Aristophane. Aucune place annoncée lors de la consultation.",
+      "category": "Théâtre",
+      "url": "https://www.burgtheater.at/spielplan/"
+    },
+    {
+      "city": "Madrid",
+      "date": "2027-01-07 – 2027-01-10",
+      "title": "Fedora",
+      "venue": "Teatro Real",
+      "description": "Opéra d’Umberto Giordano, d’après Victorien Sardou.",
+      "category": "Musique",
+      "url": "https://www.teatroreal.es/es/entradas",
+      "image": "https://www.teatroreal.es/sites/default/files/espectaculos/CabeceraWeb_1920x550_OPERA_FEDORA.jpg",
+      "credit": "Teatro Real"
+    },
+    {
+      "city": "Madrid",
+      "date": "2027-03-17 – 2027-04-18",
+      "title": "Una pequeña historia de superación",
+      "venue": "Teatro Valle-Inclán · Sala Francisco Nieva",
+      "description": "Texte et mise en scène de Berta Prieto et Lola Rosales. Surtitres anglais le 19 mars.",
+      "category": "Théâtre",
+      "url": "https://dramatico.inaem.gob.es/evento/una-pequena-historia-de-superacion/",
+      "image": "https://dramatico.inaem.gob.es/wp-content/uploads/2026/06/15-UNA-PEQUENA-HISTORIA-SUPERACION-scaled.jpg",
+      "credit": "Teatro Valle-Inclán · Sala Francisco Nieva"
+    },
+    {
+      "city": "Madrid",
+      "date": "Jusqu’au 2027-01-24",
+      "title": "El universo freudiano de Dalí",
+      "venue": "Museo Thyssen-Bornemisza",
+      "description": "Les liens entre la psychanalyse freudienne et l’imaginaire de Salvador Dalí.",
+      "category": "Expositions",
+      "url": "https://www.museothyssen.org/exposiciones"
+    },
+    {
+      "city": "Rome",
+      "date": "2027-01-07 – 2027-01-09",
+      "title": "Beethoven · Eroica",
+      "venue": "Accademia Nazionale di Santa Cecilia",
+      "description": "Riccardo Minasi dirige la Troisième Symphonie, Opferlied et Der glorreiche Augenblick.",
+      "category": "Musique",
+      "url": "https://santacecilia.it/wp-content/uploads/2026/11/Natale_Sinfonica_26-27.pdf#page=3"
+    },
+    {
+      "city": "Rome",
+      "date": "2027-01-09 – 2027-01-31",
+      "title": "La pazzia di Re Giorgio",
+      "venue": "Teatro Argentina",
+      "description": "La folie du roi George III et la crise du pouvoir à la cour britannique.",
+      "category": "Théâtre",
+      "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/"
+    },
+    {
+      "city": "Rome",
+      "date": "Jusqu’au 2027-02-07",
+      "title": "Pontormo",
+      "venue": "Scuderie del Quirinale",
+      "description": "Le peintre maniériste florentin au Quirinal. Ouverture habituelle de 10 h à 20 h.",
+      "category": "Expositions",
+      "url": "https://scuderiequirinale.it/biglietti/"
     }
   ]
 }
