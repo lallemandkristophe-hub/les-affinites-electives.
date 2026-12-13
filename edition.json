@@ -363,7 +363,7 @@
       "date": "2027-01-13",
       "title": "Mendelssohn · María Dueñas",
       "venue": "Philharmonie Berlin",
-      "description": "20 h · Christian Thielemann dirige la Staatskapelle Berlin. María Dueñas joue le Concerto en ré mineur pour violon et cordes.",
+      "description": "20 h 00 · Großer Saal · Christian Thielemann dirige la Staatskapelle Berlin. María Dueñas joue le Concerto en ré mineur pour violon et cordes.",
       "category": "Musique",
       "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57313/",
       "genres": [
@@ -1345,6 +1345,2815 @@
         "Pop-rock"
       ],
       "url": "https://www.letrianon.fr/en/event/peaches/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tosca",
+      "date": "2027-01-08",
+      "description": "19 h 30 · Puccini · Direction : Eun Sun Kim · Mise en scène : Alvis Hermanis.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tosca",
+      "date": "2027-01-15",
+      "description": "19 h 30 · Puccini · Direction : Eun Sun Kim · Mise en scène : Alvis Hermanis.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tosca",
+      "date": "2027-01-20",
+      "description": "19 h 30 · Puccini · Direction : Eun Sun Kim · Mise en scène : Alvis Hermanis.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tosca",
+      "date": "2027-01-24",
+      "description": "18 h 00 · Puccini · Direction : Eun Sun Kim · Mise en scène : Alvis Hermanis.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tosca",
+      "date": "2027-01-30",
+      "description": "19 h 30 · Puccini · Direction : Eun Sun Kim · Mise en scène : Alvis Hermanis.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tosca",
+      "date": "2027-02-05",
+      "description": "19 h 30 · Puccini · Direction : Eun Sun Kim · Mise en scène : Alvis Hermanis.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Zauberflöte",
+      "date": "2026-12-15",
+      "description": "19 h 00 · Mozart · Direction : Giuseppe Mentuccia · Mise en scène : August Everding.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Zauberflöte",
+      "date": "2026-12-26",
+      "description": "14 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : August Everding.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Zauberflöte",
+      "date": "2026-12-26",
+      "description": "19 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : August Everding.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Zauberflöte",
+      "date": "2026-12-29",
+      "description": "19 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : August Everding.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Zauberflöte",
+      "date": "2027-01-03",
+      "description": "18 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : August Everding.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Zauberflöte",
+      "date": "2027-01-06",
+      "description": "19 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : August Everding.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La Bohème",
+      "date": "2026-12-16",
+      "description": "19 h 30 · Puccini · Direction : Ivan Repušić · Mise en scène : Lindy Hume.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La Bohème",
+      "date": "2026-12-19",
+      "description": "19 h 30 · Puccini · Direction : Ivan Repušić · Mise en scène : Lindy Hume.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La Bohème",
+      "date": "2026-12-23",
+      "description": "19 h 30 · Puccini · Direction : Giuseppe Mentuccia · Mise en scène : Lindy Hume.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La Bohème",
+      "date": "2026-12-25",
+      "description": "18 h 00 · Puccini · Direction : Giuseppe Mentuccia · Mise en scène : Lindy Hume.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La Bohème",
+      "date": "2026-12-27",
+      "description": "18 h 00 · Puccini · Direction : Giuseppe Mentuccia · Mise en scène : Lindy Hume.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La Bohème",
+      "date": "2027-01-02",
+      "description": "19 h 30 · Puccini · Direction : Giuseppe Mentuccia · Mise en scène : Lindy Hume.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Nabucco",
+      "date": "2026-12-14",
+      "description": "19 h 30 · Verdi · Direction : Simone Young · Mise en scène : Emma Dante.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nabucco.15505/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Nabucco",
+      "date": "2026-12-17",
+      "description": "19 h 30 · Verdi · Direction : Simone Young · Mise en scène : Emma Dante.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nabucco.15505/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Nabucco",
+      "date": "2026-12-20",
+      "description": "18 h 00 · Verdi · Direction : Simone Young · Mise en scène : Emma Dante.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nabucco.15505/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Nabucco",
+      "date": "2026-12-22",
+      "description": "19 h 30 · Verdi · Direction : Simone Young · Mise en scène : Emma Dante.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nabucco.15505/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Konzert zum Jahreswechsel",
+      "date": "2026-12-31",
+      "description": "17 h 00 · Concert du Nouvel An · Musiques de cinéma, dont Autant en emporte le vent de Max Steiner.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/konzert-zum-jahreswechsel.27775/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Konzert zum Jahreswechsel",
+      "date": "2027-01-01",
+      "description": "16 h 00 · Concert du Nouvel An · Musiques de cinéma, dont Autant en emporte le vent de Max Steiner.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/konzert-zum-jahreswechsel.27775/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Fledermaus für Kinder",
+      "date": "2027-01-21",
+      "description": "11 h 00 · Johann Strauss fils · La Chauve-Souris pour enfants · Direction : Sebastian Ludwig · Mise en scène : Giulia Giammona.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-fledermaus-fuer-kinder.27275/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Fledermaus für Kinder",
+      "date": "2027-01-22",
+      "description": "11 h 00 · Johann Strauss fils · La Chauve-Souris pour enfants · Direction : Sebastian Ludwig · Mise en scène : Giulia Giammona.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-fledermaus-fuer-kinder.27275/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Fledermaus für Kinder",
+      "date": "2027-01-24",
+      "description": "11 h 00 · Johann Strauss fils · La Chauve-Souris pour enfants · Direction : Sebastian Ludwig · Mise en scène : Giulia Giammona.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-fledermaus-fuer-kinder.27275/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Fledermaus für Kinder",
+      "date": "2027-01-26",
+      "description": "11 h 00 · Johann Strauss fils · La Chauve-Souris pour enfants · Direction : Sebastian Ludwig · Mise en scène : Giulia Giammona.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-fledermaus-fuer-kinder.27275/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Fledermaus für Kinder",
+      "date": "2027-01-28",
+      "description": "11 h 00 · Johann Strauss fils · La Chauve-Souris pour enfants · Direction : Sebastian Ludwig · Mise en scène : Giulia Giammona.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-fledermaus-fuer-kinder.27275/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tristan und Isolde",
+      "date": "2027-02-20",
+      "description": "16 h 00 · Wagner · Direction : Christian Thielemann · Mise en scène : Harry Kupfer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tristan-und-isolde.27700/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tristan und Isolde",
+      "date": "2027-02-25",
+      "description": "16 h 00 · Wagner · Direction : Christian Thielemann · Mise en scène : Harry Kupfer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tristan-und-isolde.27700/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Tristan und Isolde",
+      "date": "2027-02-28",
+      "description": "16 h 00 · Wagner · Direction : Christian Thielemann · Mise en scène : Harry Kupfer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tristan-und-isolde.27700/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Sonderkonzert „Musik aus fernen Rundfunktagen“",
+      "date": "2027-02-06",
+      "description": "18 h 00 · Paul Lincke, Ernst Fischer et Eduard Künneke.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/sonderkonzert-musik-aus-fernen-rundfunktagen.27776/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Sonderkonzert „Musik aus fernen Rundfunktagen“",
+      "date": "2027-02-07",
+      "description": "11 h 00 · Paul Lincke, Ernst Fischer et Eduard Künneke.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/sonderkonzert-musik-aus-fernen-rundfunktagen.27776/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Symphoniekonzert IV",
+      "date": "2027-01-12",
+      "description": "19 h 00 · Mendelssohn · Christian Thielemann et María Dueñas.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/symphoniekonzert-iv.27770/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Staatskapelle Berlin · Concert symphonique V",
+      "date": "2027-02-23",
+      "description": "20 h 00 · Großer Saal · Prokofiev, Tchaïkovski et Stravinsky · Petr Popelka et Kian Soltani.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/symphoniekonzert-v.27771/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Symphoniekonzert V",
+      "date": "2027-02-24",
+      "description": "19 h 00 · Prokofiev, Tchaïkovski et Stravinsky · Petr Popelka et Kian Soltani.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/symphoniekonzert-v.27771/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Der Freischütz für Kinder",
+      "date": "2026-12-16",
+      "description": "11 h 00 · Weber · Le Freischütz pour enfants · Direction : Elias Corrinth · Mise en scène : Kai Anne Schuhmacher.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/der-freischuetz-fuer-kinder.15536/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Der Freischütz für Kinder",
+      "date": "2026-12-17",
+      "description": "11 h 00 · Weber · Le Freischütz pour enfants · Direction : Elias Corrinth · Mise en scène : Kai Anne Schuhmacher.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/der-freischuetz-fuer-kinder.15536/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Der Freischütz für Kinder",
+      "date": "2026-12-18",
+      "description": "11 h 00 · Weber · Le Freischütz pour enfants · Direction : Elias Corrinth · Mise en scène : Kai Anne Schuhmacher.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/der-freischuetz-fuer-kinder.15536/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Entführung aus dem Serail",
+      "date": "2027-01-31",
+      "description": "18 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : Andrea Moses.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-entfuehrung-aus-dem-serail.21973/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Entführung aus dem Serail",
+      "date": "2027-02-02",
+      "description": "19 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : Andrea Moses.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-entfuehrung-aus-dem-serail.21973/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Entführung aus dem Serail",
+      "date": "2027-02-07",
+      "description": "19 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : Andrea Moses.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-entfuehrung-aus-dem-serail.21973/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Entführung aus dem Serail",
+      "date": "2027-02-09",
+      "description": "19 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : Andrea Moses.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-entfuehrung-aus-dem-serail.21973/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Die Entführung aus dem Serail",
+      "date": "2027-02-17",
+      "description": "19 h 00 · Mozart · Direction : Tim Fluch · Mise en scène : Andrea Moses.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-entfuehrung-aus-dem-serail.21973/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-01-07",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-01-09",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-01-16",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-01-21",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-02-03",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-02-10",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-02-13",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-02-19",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-03-04",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-03-06",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "La traviata",
+      "date": "2027-03-13",
+      "description": "19 h 30 · Verdi · Direction : Giuseppe Mentuccia · Mise en scène : Dieter Dorn.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/la-traviata.12528/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Les Contes d’Hoffmann",
+      "date": "2027-03-03",
+      "description": "19 h 00 · Offenbach · Direction : Keri-Lynn Wilson · Mise en scène : Lydia Steier.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/les-contes-d-hoffmann.21881/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Les Contes d’Hoffmann",
+      "date": "2027-03-05",
+      "description": "19 h 00 · Offenbach · Direction : Keri-Lynn Wilson · Mise en scène : Lydia Steier.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/les-contes-d-hoffmann.21881/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Les Contes d’Hoffmann",
+      "date": "2027-03-08",
+      "description": "18 h 00 · Offenbach · Direction : Keri-Lynn Wilson · Mise en scène : Lydia Steier.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/les-contes-d-hoffmann.21881/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Salome",
+      "date": "2027-01-10",
+      "description": "18 h 00 · Richard Strauss · Direction : Axel Kober · Mise en scène : Hans Neuenfels.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/salome.96/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Salome",
+      "date": "2027-01-14",
+      "description": "19 h 30 · Richard Strauss · Direction : Axel Kober · Mise en scène : Hans Neuenfels.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/salome.96/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Salome",
+      "date": "2027-01-17",
+      "description": "18 h 00 · Richard Strauss · Direction : Axel Kober · Mise en scène : Hans Neuenfels.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/salome.96/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Salome",
+      "date": "2027-01-23",
+      "description": "19 h 30 · Richard Strauss · Direction : Axel Kober · Mise en scène : Hans Neuenfels.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/salome.96/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Salome",
+      "date": "2027-01-26",
+      "description": "19 h 30 · Richard Strauss · Direction : Axel Kober · Mise en scène : Hans Neuenfels.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/salome.96/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Staatsoper Unter den Linden",
+      "title": "Salome",
+      "date": "2027-01-29",
+      "description": "19 h 30 · Richard Strauss · Direction : Axel Kober · Mise en scène : Hans Neuenfels.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/salome.96/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Sinfoniekonzert: Rosenkavalier Enigma",
+      "date": "2026-12-16",
+      "description": "20 h 00 · Stephanie Childress dirige Mendelssohn, Strauss et Elgar.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/sinfoniekonzert-rosenkavalier-enigma.1388751",
+      "image": "https://imgtoolkit.culturebase.org/?do=rescaleIn&file=https%3A%2F%2Fimg.culturebase.org%2Fb%2F9%2Fe%2F6%2F2%2Fpic_1796027347_b9e626b67726fc596bdbc9cc825bde59.png&height=500&quality=90&width=",
+      "credit": "Olivia Kahler"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Die Zauberflöte",
+      "date": "2026-12-22",
+      "description": "19 h 30 · Mozart · La Flûte enchantée.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Die Zauberflöte",
+      "date": "2026-12-30",
+      "description": "19 h 00 · Mozart · La Flûte enchantée.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Die Zauberflöte",
+      "date": "2027-01-15",
+      "description": "19 h 30 · Mozart · La Flûte enchantée.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La bohème",
+      "date": "2026-12-13",
+      "description": "16 h 00 · Puccini · Francesca Dotto interprète Musetta.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/la-boheme.1385732",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F5%2F7%2F2%2F5%2Fpic_1773916517_657253a35c413d60bb9c68d765216356.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2022, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La bohème",
+      "date": "2026-12-15",
+      "description": "19 h 30 · Puccini · Francesca Dotto interprète Musetta.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/la-boheme.1385732",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F5%2F7%2F2%2F5%2Fpic_1773916517_657253a35c413d60bb9c68d765216356.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2022, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La bohème",
+      "date": "2026-12-17",
+      "description": "19 h 00 · Puccini · Francesca Dotto interprète Musetta.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/la-boheme.1385732",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F5%2F7%2F2%2F5%2Fpic_1773916517_657253a35c413d60bb9c68d765216356.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2022, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La bohème",
+      "date": "2026-12-20",
+      "description": "16 h 00 · Puccini · Francesca Dotto interprète Musetta.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/la-boheme.1385732",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F5%2F7%2F2%2F5%2Fpic_1773916517_657253a35c413d60bb9c68d765216356.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2022, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-23",
+      "description": "19 h 00 · Engelbert Humperdinck · Conte lyrique inspiré des frères Grimm.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/haensel-und-gretel.1385736",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2Fb%2F8%2F8%2F8%2Fd%2Fpic_1773919994_b888d224cffd7da07d43c8d10a83e18a.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2014, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-27",
+      "description": "14 h 00 · Engelbert Humperdinck · Conte lyrique inspiré des frères Grimm.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/haensel-und-gretel.1385736",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2Fb%2F8%2F8%2F8%2Fd%2Fpic_1773919994_b888d224cffd7da07d43c8d10a83e18a.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2014, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-27",
+      "description": "18 h 00 · Engelbert Humperdinck · Conte lyrique inspiré des frères Grimm.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/haensel-und-gretel.1385736",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2Fb%2F8%2F8%2F8%2Fd%2Fpic_1773919994_b888d224cffd7da07d43c8d10a83e18a.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2014, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2027-01-03",
+      "description": "16 h 00 · Engelbert Humperdinck · Conte lyrique inspiré des frères Grimm.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/haensel-und-gretel.1385736",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2Fb%2F8%2F8%2F8%2Fd%2Fpic_1773919994_b888d224cffd7da07d43c8d10a83e18a.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2014, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2027-01-09",
+      "description": "19 h 00 · Engelbert Humperdinck · Conte lyrique inspiré des frères Grimm.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/haensel-und-gretel.1385736",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2Fb%2F8%2F8%2F8%2Fd%2Fpic_1773919994_b888d224cffd7da07d43c8d10a83e18a.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2014, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Nixon in China",
+      "date": "2027-01-10",
+      "description": "16 h 00 · John Adams · Daniel Carter dirige la reprise de cet opéra sur le voyage de Nixon en Chine.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/nixon-in-china.1385484",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F1%2Ff%2Fc%2F0%2Fa%2Fpic_1773928425_1fc0ae9517917b787c9d6c1cb71cc03c.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2024, Thomas Aurin"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Nixon in China",
+      "date": "2027-01-13",
+      "description": "19 h 30 · John Adams · Daniel Carter dirige la reprise de cet opéra sur le voyage de Nixon en Chine.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/nixon-in-china.1385484",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F1%2Ff%2Fc%2F0%2Fa%2Fpic_1773928425_1fc0ae9517917b787c9d6c1cb71cc03c.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2024, Thomas Aurin"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Nixon in China",
+      "date": "2027-01-23",
+      "description": "19 h 30 · John Adams · Daniel Carter dirige la reprise de cet opéra sur le voyage de Nixon en Chine.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/nixon-in-china.1385484",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F1%2Ff%2Fc%2F0%2Fa%2Fpic_1773928425_1fc0ae9517917b787c9d6c1cb71cc03c.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2024, Thomas Aurin"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Nixon in China",
+      "date": "2027-01-30",
+      "description": "19 h 30 · John Adams · Daniel Carter dirige la reprise de cet opéra sur le voyage de Nixon en Chine.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/nixon-in-china.1385484",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F1%2Ff%2Fc%2F0%2Fa%2Fpic_1773928425_1fc0ae9517917b787c9d6c1cb71cc03c.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2024, Thomas Aurin"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Good Vibes Only",
+      "date": "2027-01-22",
+      "description": "18 h 00 · Bára Gísladóttir · Nouvelle production créée à Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/good-vibes-only.1386831",
+      "image": "https://imgtoolkit.culturebase.org/?do=rescaleIn&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F1%2Ff%2F3%2F7%2Fpic_1769691072_61f37ce91695c00264b85ebe4b046381.jpeg&height=100&quality=10&width=180",
+      "credit": "Fanny Tanck"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Good Vibes Only",
+      "date": "2027-01-27",
+      "description": "19 h 30 · Bára Gísladóttir · Nouvelle production créée à Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/good-vibes-only.1386831",
+      "image": "https://imgtoolkit.culturebase.org/?do=rescaleIn&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F1%2Ff%2F3%2F7%2Fpic_1769691072_61f37ce91695c00264b85ebe4b046381.jpeg&height=100&quality=10&width=180",
+      "credit": "Fanny Tanck"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Good Vibes Only",
+      "date": "2027-01-31",
+      "description": "16 h 00 · Bára Gísladóttir · Nouvelle production créée à Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/good-vibes-only.1386831",
+      "image": "https://imgtoolkit.culturebase.org/?do=rescaleIn&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F1%2Ff%2F3%2F7%2Fpic_1769691072_61f37ce91695c00264b85ebe4b046381.jpeg&height=100&quality=10&width=180",
+      "credit": "Fanny Tanck"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Good Vibes Only",
+      "date": "2027-02-06",
+      "description": "19 h 00 · Bára Gísladóttir · Nouvelle production créée à Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/good-vibes-only.1386831",
+      "image": "https://imgtoolkit.culturebase.org/?do=rescaleIn&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F1%2Ff%2F3%2F7%2Fpic_1769691072_61f37ce91695c00264b85ebe4b046381.jpeg&height=100&quality=10&width=180",
+      "credit": "Fanny Tanck"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Good Vibes Only",
+      "date": "2027-02-12",
+      "description": "19 h 30 · Bára Gísladóttir · Nouvelle production créée à Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/good-vibes-only.1386831",
+      "image": "https://imgtoolkit.culturebase.org/?do=rescaleIn&file=https%3A%2F%2Fimg.culturebase.org%2F6%2F1%2Ff%2F3%2F7%2Fpic_1769691072_61f37ce91695c00264b85ebe4b046381.jpeg&height=100&quality=10&width=180",
+      "credit": "Fanny Tanck"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Rigoletto",
+      "date": "2027-01-29",
+      "description": "19 h 00 · Verdi · Roman Burdenko dans le rôle-titre, sous la direction d’Anna Handler.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/rigoletto.1385794",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F0%2F7%2F5%2F5%2F8%2Fpic_1774344150_075586433d2d6c4305fc8ab820b0f391.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2023, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Rigoletto",
+      "date": "2027-02-03",
+      "description": "19 h 30 · Verdi · Roman Burdenko dans le rôle-titre, sous la direction d’Anna Handler.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/rigoletto.1385794",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F0%2F7%2F5%2F5%2F8%2Fpic_1774344150_075586433d2d6c4305fc8ab820b0f391.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2023, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Rigoletto",
+      "date": "2027-02-05",
+      "description": "19 h 30 · Verdi · Roman Burdenko dans le rôle-titre, sous la direction d’Anna Handler.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/rigoletto.1385794",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F0%2F7%2F5%2F5%2F8%2Fpic_1774344150_075586433d2d6c4305fc8ab820b0f391.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2023, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Rigoletto",
+      "date": "2027-02-19",
+      "description": "19 h 00 · Verdi · Roman Burdenko dans le rôle-titre, sous la direction d’Anna Handler.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/production/rigoletto.1385794",
+      "image": "https://imgtoolkit.culturebase.org/?ar_method=cropIn&ar_ratio=1.33&color=535353&do=cropOut&file=https%3A%2F%2Fimg.culturebase.org%2F0%2F7%2F5%2F5%2F8%2Fpic_1774344150_075586433d2d6c4305fc8ab820b0f391.jpeg&height=800&min_length=285&quality=8&width=1512",
+      "credit": "2023, Bettina Stöß"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Die Entführung aus dem Serail",
+      "date": "2026-12-18",
+      "description": "Mozart · Direction de Stephanie Childress.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La traviata",
+      "date": "2026-12-26",
+      "description": "Verdi · Federica Lombardi et Attilio Glaser, direction Michele Spotti.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La traviata",
+      "date": "2026-12-28",
+      "description": "Verdi · Federica Lombardi et Attilio Glaser, direction Michele Spotti.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La traviata",
+      "date": "2026-12-31",
+      "description": "Verdi · Federica Lombardi et Attilio Glaser, direction Michele Spotti.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "La traviata",
+      "date": "2027-01-02",
+      "description": "Verdi · Federica Lombardi et Attilio Glaser, direction Michele Spotti.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Le nozze di Figaro",
+      "date": "2027-01-28",
+      "description": "Mozart · Florian Sempey et Maria Bengtsson, direction Riccardo Minasi.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Le nozze di Figaro",
+      "date": "2027-02-02",
+      "description": "Mozart · Florian Sempey et Maria Bengtsson, direction Riccardo Minasi.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Le nozze di Figaro",
+      "date": "2027-02-04",
+      "description": "Mozart · Florian Sempey et Maria Bengtsson, direction Riccardo Minasi.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Le nozze di Figaro",
+      "date": "2027-02-09",
+      "description": "Mozart · Florian Sempey et Maria Bengtsson, direction Riccardo Minasi.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Deutsche Oper Berlin",
+      "title": "Così fan tutte",
+      "date": "2027-02-28",
+      "description": "Mozart · Première sous la direction de Riccardo Minasi.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://deutscheoperberlin.de/de_DE/calendar"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pippi Langstrumpf",
+      "date": "2026-12-13",
+      "description": "16 h 00 · Schillertheater, grande salle · Franz Wittenbrink.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/pippi-langstrumpf/1329/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/ec80bc3706463d79e3ddac563d3dbfdd/12144/bb_8486.jpg",
+      "credit": "Barbara Braun"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Singt mit!",
+      "date": "2026-12-14",
+      "description": "18 h 00 · Schillertheater, grande salle · Concert participatif pour enfants.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/singt-mit/1371/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-15",
+      "description": "18 h 00 · Schillertheater, grande salle · Engelbert Humperdinck.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/haensel-und-gretel/1242/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/fe4001aa84798f70b5c05743a5ca236a/12151/2650_kob_haensel_windszus_01222025-verbessert-nr.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Jewgeni Onegin",
+      "date": "2026-12-16",
+      "description": "19 h 00 · Schillertheater, grande salle · Pjotr Tschaikowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/jewgeni-onegin/1259/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/bc5d728db7bb2e296eb590b2519c3194/838/kob_jewgenionegin_0009.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Madama Butterfly",
+      "date": "2026-12-18",
+      "description": "19 h 00 · Schillertheater, grande salle · Giacomo Puccini.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/madama-butterfly/1397/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/cb31fd48bebe671c39bff86d1dd26536/14268/madame_butterfly_024.jpg",
+      "credit": "Bernd Uhlig"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-19",
+      "description": "19 h 00 · Schillertheater, grande salle · Engelbert Humperdinck.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/haensel-und-gretel/1242/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/fe4001aa84798f70b5c05743a5ca236a/12151/2650_kob_haensel_windszus_01222025-verbessert-nr.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Bretter, die die Welt bedeuten",
+      "date": "2026-12-20",
+      "description": "19 h 00 · Schillertheater, grande salle · Gerhard Kneifel.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/bretter-die-die-welt-bedeuten/1388/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-21",
+      "description": "18 h 00 · Schillertheater, grande salle · Engelbert Humperdinck.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/haensel-und-gretel/1242/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/fe4001aa84798f70b5c05743a5ca236a/12151/2650_kob_haensel_windszus_01222025-verbessert-nr.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Jewgeni Onegin",
+      "date": "2026-12-22",
+      "description": "19 h 00 · Schillertheater, grande salle · Pjotr Tschaikowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/jewgeni-onegin/1259/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/bc5d728db7bb2e296eb590b2519c3194/838/kob_jewgenionegin_0009.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Orpheus in der Unterwelt",
+      "date": "2026-12-23",
+      "description": "19 h 00 · Schillertheater, grande salle · Jacques Offenbach.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/orpheus-in-der-unterwelt/1308/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/f8f670b830a6797bed1460930530008c/904/orphe_kob_185a.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Jewgeni Onegin",
+      "date": "2026-12-25",
+      "description": "18 h 00 · Schillertheater, grande salle · Pjotr Tschaikowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/jewgeni-onegin/1259/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/bc5d728db7bb2e296eb590b2519c3194/838/kob_jewgenionegin_0009.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pippi Langstrumpf",
+      "date": "2026-12-26",
+      "description": "11 h 00 · Schillertheater, grande salle · Franz Wittenbrink.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/pippi-langstrumpf/1329/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/ec80bc3706463d79e3ddac563d3dbfdd/12144/bb_8486.jpg",
+      "credit": "Barbara Braun"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Bretter, die die Welt bedeuten",
+      "date": "2026-12-26",
+      "description": "19 h 00 · Schillertheater, grande salle · Gerhard Kneifel.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/bretter-die-die-welt-bedeuten/1388/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Madama Butterfly",
+      "date": "2026-12-27",
+      "description": "18 h 00 · Schillertheater, grande salle · Giacomo Puccini.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/madama-butterfly/1397/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/cb31fd48bebe671c39bff86d1dd26536/14268/madame_butterfly_024.jpg",
+      "credit": "Bernd Uhlig"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Orpheus in der Unterwelt",
+      "date": "2026-12-28",
+      "description": "19 h 00 · Schillertheater, grande salle · Jacques Offenbach.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/orpheus-in-der-unterwelt/1308/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/f8f670b830a6797bed1460930530008c/904/orphe_kob_185a.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-29",
+      "description": "19 h 00 · Schillertheater, grande salle · Engelbert Humperdinck.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/haensel-und-gretel/1242/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/fe4001aa84798f70b5c05743a5ca236a/12151/2650_kob_haensel_windszus_01222025-verbessert-nr.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Bretter, die die Welt bedeuten",
+      "date": "2026-12-30",
+      "description": "19 h 00 · Schillertheater, grande salle · Gerhard Kneifel.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/bretter-die-die-welt-bedeuten/1388/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Orpheus in der Unterwelt",
+      "date": "2026-12-31",
+      "description": "18 h 00 · Schillertheater, grande salle · Jacques Offenbach.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/orpheus-in-der-unterwelt/1308/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/f8f670b830a6797bed1460930530008c/904/orphe_kob_185a.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "HOPPla, jetzt komm ich!",
+      "date": "2027-01-01",
+      "description": "18 h 00 · Schillertheater, grande salle · Concert du Nouvel An avec Max Hopp.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/neujahrskonzert/1411/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Madama Butterfly",
+      "date": "2027-01-02",
+      "description": "19 h 30 · Schillertheater, grande salle · Giacomo Puccini.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/madama-butterfly/1397/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/cb31fd48bebe671c39bff86d1dd26536/14268/madame_butterfly_024.jpg",
+      "credit": "Bernd Uhlig"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pippi Langstrumpf",
+      "date": "2027-01-03",
+      "description": "16 h 00 · Schillertheater, grande salle · Franz Wittenbrink.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/pippi-langstrumpf/1329/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/ec80bc3706463d79e3ddac563d3dbfdd/12144/bb_8486.jpg",
+      "credit": "Barbara Braun"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2027-01-08",
+      "description": "19 h 00 · Schillertheater, grande salle · Engelbert Humperdinck.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/haensel-und-gretel/1242/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/fe4001aa84798f70b5c05743a5ca236a/12151/2650_kob_haensel_windszus_01222025-verbessert-nr.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-01-09",
+      "description": "19 h 30 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pippi Langstrumpf",
+      "date": "2027-01-10",
+      "description": "16 h 00 · Schillertheater, grande salle · Franz Wittenbrink.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/pippi-langstrumpf/1329/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/ec80bc3706463d79e3ddac563d3dbfdd/12144/bb_8486.jpg",
+      "credit": "Barbara Braun"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Der ewige Kreis",
+      "date": "2027-01-11",
+      "description": "19 h 30 · Schillertheater, foyer · Musique de chambre · Stockhausen et Vivaldi.",
+      "genres": [
+        "Préclassique",
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/der-ewige-kreis/1373/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-01-14",
+      "description": "19 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Madama Butterfly",
+      "date": "2027-01-15",
+      "description": "19 h 00 · Schillertheater, grande salle · Giacomo Puccini.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/madama-butterfly/1397/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/cb31fd48bebe671c39bff86d1dd26536/14268/madame_butterfly_024.jpg",
+      "credit": "Bernd Uhlig"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-01-16",
+      "description": "19 h 30 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pippi Langstrumpf",
+      "date": "2027-01-17",
+      "description": "16 h 00 · Schillertheater, grande salle · Franz Wittenbrink.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/pippi-langstrumpf/1329/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/ec80bc3706463d79e3ddac563d3dbfdd/12144/bb_8486.jpg",
+      "credit": "Barbara Braun"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-01-22",
+      "description": "19 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Hänsel und Gretel",
+      "date": "2027-01-23",
+      "description": "16 h 00 · Schillertheater, grande salle · Engelbert Humperdinck.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/haensel-und-gretel/1242/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/fe4001aa84798f70b5c05743a5ca236a/12151/2650_kob_haensel_windszus_01222025-verbessert-nr.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-01-24",
+      "description": "18 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-01-29",
+      "description": "19 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Król Roger",
+      "date": "2027-01-30",
+      "description": "19 h 00 · Schillertheater, grande salle · Karol Szymanowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-01-31",
+      "description": "18 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Muzyka",
+      "date": "2027-02-01",
+      "description": "19 h 30 · Schillertheater, foyer · Musique de chambre · Szymanowski et Bacewicz.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/muzyka/1378/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Król Roger",
+      "date": "2027-02-05",
+      "description": "19 h 00 · Schillertheater, grande salle · Karol Szymanowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-06",
+      "description": "19 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-02-07",
+      "description": "18 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/akhnaten-echnaton/1290/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-09",
+      "description": "19 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Only in America",
+      "date": "2027-02-11",
+      "description": "19 h 00 · Schillertheater, grande salle · Concert symphonique · Bernstein et Kris Bowers.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/only-in-america/1372/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-12",
+      "description": "19 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-02-13",
+      "description": "19 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/akhnaten-echnaton/1290/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-14",
+      "description": "16 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Zweisamkeit",
+      "date": "2027-02-15",
+      "description": "19 h 30 · Schillertheater, foyer · Musique de chambre · C. P. E. Bach, Schumann et Widmann.",
+      "genres": [
+        "Préclassique",
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/zweisamkeitklarinette-und-floete-im-doppelpack/1382/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-17",
+      "description": "19 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-19",
+      "description": "19 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Echnaton (Akhnaten)",
+      "date": "2027-02-20",
+      "description": "19 h 00 · Schillertheater, grande salle · Philip Glass.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/akhnaten-echnaton/1290/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/c9f0f59a57ea86bacd163b84e4e8de0c/8905/echnaton_bk_kob_031.jpg",
+      "credit": "Monika Rittershaus"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-21",
+      "description": "18 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-26",
+      "description": "19 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pferd frisst Hut",
+      "date": "2027-02-27",
+      "description": "19 h 00 · Schillertheater, grande salle · Herbert Grönemeyer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/2d626c59ac13432e90bd5c0e442e098c/8230/1072_kob_pferd_jan_windszus_02052025-verbessert-nr_1.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-02-28",
+      "description": "18 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-02/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pferd frisst Hut",
+      "date": "2027-03-01",
+      "description": "19 h 00 · Schillertheater, grande salle · Herbert Grönemeyer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/pferd-frisst-hut/1315/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/2d626c59ac13432e90bd5c0e442e098c/8230/1072_kob_pferd_jan_windszus_02052025-verbessert-nr_1.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Anatevka",
+      "date": "2027-03-02",
+      "description": "19 h 00 · Schillertheater, grande salle · Un violon sur le toit · Jerry Bock.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/anatevka/1280/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/3d74856dc373b8fbdc386c9c68b25d46/11812/kob_anatevka_2064.jpg",
+      "credit": "Iko Freese / drama-berlin.de"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pferd frisst Hut",
+      "date": "2027-03-03",
+      "description": "19 h 00 · Schillertheater, grande salle · Herbert Grönemeyer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/pferd-frisst-hut/1315/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/2d626c59ac13432e90bd5c0e442e098c/8230/1072_kob_pferd_jan_windszus_02052025-verbessert-nr_1.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Król Roger",
+      "date": "2027-03-04",
+      "description": "19 h 00 · Schillertheater, grande salle · Karol Szymanowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/krol-roger/1410/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Ball der Komischen Oper Berlin",
+      "date": "2027-03-06",
+      "description": "19 h 00 · Schillertheater, grande salle · Bal de la Komische Oper.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/opernball-2027/1412/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/37e72007e9d02397ed116e970722b8b9/13387/240217-192622_ko-opernballpeteradamik-classipix__ada2058.jpg",
+      "credit": "Peter Adamik"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pferd frisst Hut",
+      "date": "2027-03-07",
+      "description": "18 h 00 · Schillertheater, grande salle · Herbert Grönemeyer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/pferd-frisst-hut/1315/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/2d626c59ac13432e90bd5c0e442e098c/8230/1072_kob_pferd_jan_windszus_02052025-verbessert-nr_1.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Król Roger",
+      "date": "2027-03-08",
+      "description": "18 h 00 · Schillertheater, grande salle · Karol Szymanowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/krol-roger/1410/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Götterfunken",
+      "date": "2027-03-09",
+      "description": "19 h 30 · Schillertheater, foyer · Musique de chambre · Beethoven et Adolphe Blanc.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/goetterfunken/1383/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Pferd frisst Hut",
+      "date": "2027-03-12",
+      "description": "19 h 00 · Schillertheater, grande salle · Herbert Grönemeyer.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/pferd-frisst-hut/1315/",
+      "image": "https://kob-6a25.kxcdn.com/content-images/image720/2d626c59ac13432e90bd5c0e442e098c/8230/1072_kob_pferd_jan_windszus_02052025-verbessert-nr_1.jpg",
+      "credit": "Jan Windszus Photography"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Komische Oper Berlin",
+      "title": "Król Roger",
+      "date": "2027-03-13",
+      "description": "19 h 30 · Schillertheater, grande salle · Karol Szymanowski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-03/krol-roger/1410/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Martha Argerich et Lahav Shani",
+      "date": "2027-02-25",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Debussy, Troisième Concerto de Prokofiev et Tableaux d’une exposition de Moussorgski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57114/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/b/csm_Shani_Lahav_027_credit_Marco_Borggreve5000_29b9470864.jpg",
+      "credit": "Marco Borggreve"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Martha Argerich et Lahav Shani",
+      "date": "2027-02-26",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Debussy, Troisième Concerto de Prokofiev et Tableaux d’une exposition de Moussorgski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57114/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/b/csm_Shani_Lahav_027_credit_Marco_Borggreve5000_29b9470864.jpg",
+      "credit": "Marco Borggreve"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Martha Argerich et Lahav Shani",
+      "date": "2027-02-27",
+      "description": "19 h 00 · Großer Saal · Berliner Philharmoniker · Debussy, Troisième Concerto de Prokofiev et Tableaux d’une exposition de Moussorgski.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57114/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/b/csm_Shani_Lahav_027_credit_Marco_Borggreve5000_29b9470864.jpg",
+      "credit": "Marco Borggreve"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Vilde Frang et Sakari Oramo",
+      "date": "2027-02-11",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Création de Phantoms de Brett Dean et Concerto pour violon de Britten.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57108/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/a/1/csm_Oramo_Sakari_c_Benjamin_Ealovega_fd632e636e.jpg",
+      "credit": "Benjamin Ealovega"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Vilde Frang et Sakari Oramo",
+      "date": "2027-02-12",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Création de Phantoms de Brett Dean et Concerto pour violon de Britten.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57108/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/a/1/csm_Oramo_Sakari_c_Benjamin_Ealovega_fd632e636e.jpg",
+      "credit": "Benjamin Ealovega"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Vilde Frang et Sakari Oramo",
+      "date": "2027-02-13",
+      "description": "19 h 00 · Großer Saal · Berliner Philharmoniker · Création de Phantoms de Brett Dean et Concerto pour violon de Britten.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57108/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/a/1/csm_Oramo_Sakari_c_Benjamin_Ealovega_fd632e636e.jpg",
+      "credit": "Benjamin Ealovega"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Mahler, Diepenbrock et Schubert",
+      "date": "2027-02-18",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Markus Poschner dirige Christian Gerhaher.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57111/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/6/5/csm_Poschner_Markus_c_Josipovic_Robert_erw_45b470aef3.jpg",
+      "credit": "Robert Josipovic"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Mahler, Diepenbrock et Schubert",
+      "date": "2027-02-19",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Markus Poschner dirige Christian Gerhaher.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57111/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/6/5/csm_Poschner_Markus_c_Josipovic_Robert_erw_45b470aef3.jpg",
+      "credit": "Robert Josipovic"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Mahler, Diepenbrock et Schubert",
+      "date": "2027-02-20",
+      "description": "19 h 00 · Großer Saal · Berliner Philharmoniker · Markus Poschner dirige Christian Gerhaher.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57111/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/6/5/csm_Poschner_Markus_c_Josipovic_Robert_erw_45b470aef3.jpg",
+      "credit": "Robert Josipovic"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Lust und Laune",
+      "date": "2027-02-21",
+      "description": "15 h 30 · Großer Saal · Berliner Symphoniker · Direction de David Reiland.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57387/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Les Quatre Saisons",
+      "date": "2027-02-07",
+      "description": "19 h 00 · Kammermusiksaal · Reinhard Goebel et la Karajan-Akademie · Vivaldi, Haendel, Fasch et Heinichen.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57104/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/1/a/csm_Goebel_Rainhard_9002_Kopie_c_Wolf_Silveri_c44b0508c4.jpg",
+      "credit": "Peter Adamik"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "John Storgårds et Vivi Vassileva",
+      "date": "2027-02-24",
+      "description": "20 h 00 · Großer Saal · Rundfunk-Sinfonieorchester Berlin · Tarkiainen, Tan Dun, Mendelssohn et Sibelius.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57487/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Wunsch & Weihnacht",
+      "date": "2026-12-13",
+      "description": "15 h 30 · Großer Saal · Berliner Symphoniker · Suite de Hänsel und Gretel de Humperdinck.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57385/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Beethoven, Mendelssohn et Weber",
+      "date": "2026-12-25",
+      "description": "15 h 30 · Großer Saal · Cinquième Concerto pour piano et Cinquième Symphonie de Beethoven.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57341/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/8/a/csm_Paul_Ji_c_Peter_Adamik_web_5850eb0b5a.jpg",
+      "credit": "Peter Adamik"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Gala de Noël",
+      "date": "2026-12-13",
+      "description": "15 h 00 · Kammermusiksaal · Orchester Ronny Heinrich.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57458/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Berlioz · L’Enfance du Christ",
+      "date": "2026-12-17",
+      "description": "20 h 00 · Großer Saal · Maxime Pascal dirige les Berliner Philharmoniker.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57079/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/7/csm_Pascal_Maxime_2024_c_Gosselin_Simon_9d1fbb1388.jpg",
+      "credit": "Simon Gosselin"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Berlioz · L’Enfance du Christ",
+      "date": "2026-12-18",
+      "description": "20 h 00 · Großer Saal · Maxime Pascal dirige les Berliner Philharmoniker.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57079/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/7/csm_Pascal_Maxime_2024_c_Gosselin_Simon_9d1fbb1388.jpg",
+      "credit": "Simon Gosselin"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Berlioz · L’Enfance du Christ",
+      "date": "2026-12-19",
+      "description": "19 h 00 · Großer Saal · Maxime Pascal dirige les Berliner Philharmoniker.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57079/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/7/csm_Pascal_Maxime_2024_c_Gosselin_Simon_9d1fbb1388.jpg",
+      "credit": "Simon Gosselin"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Comédies musicales, opéra et cinéma",
+      "date": "2026-12-31",
+      "description": "15 h 00 · Kammermusiksaal · Berliner Symphoniker.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57386/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Comédies musicales, opéra et cinéma",
+      "date": "2026-12-31",
+      "description": "18 h 30 · Kammermusiksaal · Berliner Symphoniker.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57386/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Concert de Noël · Vladimir Jurowski",
+      "date": "2026-12-23",
+      "description": "19 h 00 · Großer Saal · Rundfunk-Sinfonieorchester Berlin · Ouverture de Hänsel und Gretel.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57249/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Mahler · Résurrection",
+      "date": "2027-03-12",
+      "description": "20 h 00 · Großer Saal · Susanna Mälkki dirige le Deutsches Symphonie-Orchester Berlin dans la Deuxième Symphonie.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57304/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Mahler · Résurrection",
+      "date": "2027-03-13",
+      "description": "20 h 00 · Großer Saal · Susanna Mälkki dirige le Deutsches Symphonie-Orchester Berlin dans la Deuxième Symphonie.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57304/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Filmmusik Live",
+      "date": "2027-03-11",
+      "description": "20 h 00 · Großer Saal · Leipziger Philharmoniker · Musiques de films.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57478/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/e/4/csm_Filmmusik_live_philharmonie_leipzig_c_Konrad_Stoehr_239ae0d9df.jpg",
+      "credit": "Konrad Stöhr"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Münchner Festspielorchester",
+      "date": "2027-03-08",
+      "description": "20 h 00 · Großer Saal · Maximilian Haberstock dirige la Quatrième Symphonie de Schumann.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57440/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Strauss, Berlioz et Boulez",
+      "date": "2027-01-21",
+      "description": "20 h 00 · Großer Saal · François-Xavier Roth dirige les Berliner Philharmoniker avec Véronique Gens.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57095/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/3/6/csm_Roth_Francois_Xavier_019_c_Marco_Borggreve_57cf6bb143.jpg",
+      "credit": "Marco Borggreve"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Strauss, Berlioz et Boulez",
+      "date": "2027-01-22",
+      "description": "20 h 00 · Großer Saal · François-Xavier Roth dirige les Berliner Philharmoniker avec Véronique Gens.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57095/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/3/6/csm_Roth_Francois_Xavier_019_c_Marco_Borggreve_57cf6bb143.jpg",
+      "credit": "Marco Borggreve"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Strauss, Berlioz et Boulez",
+      "date": "2027-01-23",
+      "description": "19 h 00 · Großer Saal · François-Xavier Roth dirige les Berliner Philharmoniker avec Véronique Gens.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57095/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/3/6/csm_Roth_Francois_Xavier_019_c_Marco_Borggreve_57cf6bb143.jpg",
+      "credit": "Marco Borggreve"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Ouverture de la Biennale",
+      "date": "2027-01-14",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Kirill Petrenko et Ludwig Quandt dans Messiaen, Nemtsov, Bruch et Hindemith.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57088/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/2/d/csm_Kirill_Petrenko_221114_c_Stephan_Rabold_19b2789299.jpg",
+      "credit": "Stephan Rabold"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Ouverture de la Biennale",
+      "date": "2027-01-15",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker · Kirill Petrenko et Ludwig Quandt dans Messiaen, Nemtsov, Bruch et Hindemith.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57088/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/2/d/csm_Kirill_Petrenko_221114_c_Stephan_Rabold_19b2789299.jpg",
+      "credit": "Stephan Rabold"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Ouverture de la Biennale",
+      "date": "2027-01-16",
+      "description": "19 h 00 · Großer Saal · Berliner Philharmoniker · Kirill Petrenko et Ludwig Quandt dans Messiaen, Nemtsov, Bruch et Hindemith.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57088/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/2/d/csm_Kirill_Petrenko_221114_c_Stephan_Rabold_19b2789299.jpg",
+      "credit": "Stephan Rabold"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Jeunes talents de Corée",
+      "date": "2027-01-21",
+      "description": "19 h 30 · Kammermusiksaal · Musique de chambre · Brahms, Sonate pour violoncelle en fa majeur, premier mouvement.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57495/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Berliner Sibelius Orchester",
+      "date": "2027-01-17",
+      "description": "20 h 00 · Großer Saal · Juan Pechuan Ramirez dirige le Prélude à l’après-midi d’un faune de Debussy.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57490/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "RIAS Kammerchor",
+      "date": "2027-02-20",
+      "description": "20 h 00 · Kammermusiksaal · Gijs Leenaars et Philip Mayers · Extraits de Hafis de Friedrich Gernsheim.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57486/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Carte blanche · Berlin, hör mal!",
+      "date": "2027-02-25",
+      "description": "17 h 00 · Kammermusiksaal · Karajan-Akademie des Berliner Philharmoniker.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57113/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/8/a/csm_Karajan_Pano2026-11_Ausschnitt2_7abaa47c51.jpg",
+      "credit": "Peter Adamik"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Hommage à Beethoven",
+      "date": "2027-02-08",
+      "description": "20 h 00 · Kammermusiksaal · Alina Ibragimova et le Mahler Chamber Orchestra · Concerto pour violon.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57105/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Kyohei Sorita · Récital de piano",
+      "date": "2027-02-19",
+      "description": "20 h 00 · Kammermusiksaal · Mozart, Brahms, Liszt et la sonate Hammerklavier de Beethoven.",
+      "genres": [
+        "Préclassique",
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57272/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/a/4/csm_270219-Sorita-c-Shumpei-Ohsugi_web_f7ae92117a.jpg",
+      "credit": "Shumpei Ohshugi"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Le Carnaval des animaux",
+      "date": "2027-02-13",
+      "description": "15 h 30 · Kammermusiksaal · Saint-Saëns · Concert familial avec ballet, Kammerorchester Unter den Linden.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57376/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/5/1/csm_TTT_Illu_Karneval-der-Tiere-web2-c-Doris-Eisenburger_d34f5f2059.jpg",
+      "credit": "Doris Eisenburger"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Vivaldi, Mozart et Dvořák",
+      "date": "2027-02-28",
+      "description": "15 h 30 · Kammermusiksaal · Hovhannes Baghdasaryan interprète Les Quatre Saisons.",
+      "genres": [
+        "Préclassique",
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57484/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/d/f/csm_Kammerorchester_der_Neuen_Philharmonie_Hamburg_Tigran_Mikaelyan__5e416c4068.jpg",
+      "credit": "Sabine Michalak"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "An Evening with Marcin",
+      "date": "2027-02-24",
+      "description": "20 h 00 · Kammermusiksaal · Marcin à la guitare.",
+      "genres": [
+        "Pop-rock"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57500/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/c/csm_Marcin-c-Lea-Harmoza_web_4c453295d9.jpg",
+      "credit": "Lea Harmoza"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Dvořák · Stabat Mater",
+      "date": "2027-02-21",
+      "description": "15 h 30 · Kammermusiksaal · Sinfonischer Chor Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57482/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/b/8/csm_Nikola-Proksch-c-Jana-Kanokova_web_e9b6eadf45.jpg",
+      "credit": "Jana Kanokova"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Beethoven · Scharoun Ensemble",
+      "date": "2027-02-28",
+      "description": "20 h 00 · Kammermusiksaal · Quintette op. 16, Trio des Esprits et Septuor op. 20.",
+      "genres": [
+        "Préclassique",
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57271/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/3/a/csm_270228-Maxim-Emelyanychev-c-Andrej-Grilc_web_64b578ac97.jpg",
+      "credit": "Andrej Grilc"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Nouvel An avec The Dark Tenor",
+      "date": "2027-01-04",
+      "description": "20 h 00 · Großer Saal · Billy Andrews, entre classique et pop.",
+      "genres": [
+        "Pop-rock"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57475/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/d/2/csm_Dark-Tenor-Neujahr-27-c-Red-Raven_web_29baae4482.jpg",
+      "credit": "Red Raven"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Bundesjugendorchester",
+      "date": "2027-01-10",
+      "description": "11 h 00 · Großer Saal · Markus Poschner dirige Debussy et Wagner.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57084/",
+      "image": "https://www.berliner-philharmoniker.de/fileadmin/_processed_/e/4/csm_BJO-Weikersheim__c__BJO_Stephan_Klein_91c1a17ac1.jpg",
+      "credit": "Stephan Klein"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Opérette, comédie musicale et cinéma",
+      "date": "2027-01-02",
+      "description": "20 h 00 · Kammermusiksaal · Berliner Symphoniker.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57466/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Deutsch-Skandinavische Jugend-Philharmonie",
+      "date": "2027-01-05",
+      "description": "20 h 00 · Großer Saal · Grieg · Extraits de Peer Gynt.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57488/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Bach · Messe en si mineur",
+      "date": "2027-01-01",
+      "description": "20 h 00 · Großer Saal · RIAS Kammerchor et Akademie für Alte Musik Berlin.",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57485/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Concert de la Saint-Sylvestre",
+      "date": "2026-12-29",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker et Kirill Petrenko · Prokofiev, Chostakovitch, Nicolai et les deux Strauss.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/saisonhighlights/saison-2026-27/kirill-petrenko/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Concert de la Saint-Sylvestre",
+      "date": "2026-12-30",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker et Kirill Petrenko · Prokofiev, Chostakovitch, Nicolai et les deux Strauss.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/saisonhighlights/saison-2026-27/kirill-petrenko/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Concert de la Saint-Sylvestre",
+      "date": "2026-12-31",
+      "description": "17 h 30 · Großer Saal · Berliner Philharmoniker et Kirill Petrenko · Prokofiev, Chostakovitch, Nicolai et les deux Strauss.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/saisonhighlights/saison-2026-27/kirill-petrenko/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Mathis der Maler · Concert familial",
+      "date": "2027-01-17",
+      "description": "11 h 00 · Großer Saal · Berliner Philharmoniker et Kirill Petrenko · Paul Hindemith.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/saisonhighlights/saison-2026-27/kirill-petrenko/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Beethoven · Missa solemnis",
+      "date": "2027-01-28",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker et Kirill Petrenko · Avec le Rundfunkchor Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/saisonhighlights/saison-2026-27/kirill-petrenko/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Beethoven · Missa solemnis",
+      "date": "2027-01-29",
+      "description": "20 h 00 · Großer Saal · Berliner Philharmoniker et Kirill Petrenko · Avec le Rundfunkchor Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/saisonhighlights/saison-2026-27/kirill-petrenko/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Musique",
+      "venue": "Philharmonie Berlin",
+      "title": "Beethoven · Missa solemnis",
+      "date": "2027-01-30",
+      "description": "19 h 00 · Großer Saal · Berliner Philharmoniker et Kirill Petrenko · Avec le Rundfunkchor Berlin.",
+      "genres": [
+        "Classique"
+      ],
+      "url": "https://www.berliner-philharmoniker.de/konzerte/saisonhighlights/saison-2026-27/kirill-petrenko/"
     }
   ]
 }

@@ -23,7 +23,7 @@ ITA, Frascati, Bellevue, De Krakeling
 
 ## Berlin
 Museumsinsel, Neue Nationalgalerie, Hamburger Bahnhof, Gropius Bau, C/O Berlin, Berlinische Galerie, Gemäldegalerie
-Philharmonie, Konzerthaus, Staatsoper, Deutsche Oper, Komische Oper, Pierre Boulez Saal · Pop-rock : Columbiahalle, Uber Arena, Huxleys
+Philharmonie Berlin (Großer Saal et Kammermusiksaal, Berliner Philharmoniker et invités), Konzerthaus, Staatsoper Unter den Linden, Deutsche Oper Berlin, Komische Oper Berlin (Schillertheater et autres scènes), Pierre Boulez Saal · Pop-rock : Columbiahalle, Uber Arena, Huxleys
 Berliner Ensemble, Schaubühne, Deutsches Theater, Volksbühne, Gorki
 
 ## Vienne

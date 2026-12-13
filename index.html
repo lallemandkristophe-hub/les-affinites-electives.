@@ -20,6 +20,9 @@ for(let name of ['',...genres]){let b=node(filters,'button',name||'Tous les genr
 node(filters,'span','Préclassique avant 1800 · Classique dès 1800').style.font='13px system-ui';
 const venue=node($('.bar'),'select');venue.setAttribute('aria-label','Filtrer par établissement');venue.style.cssText='max-width:100%;padding:9px;border:1px solid #bdb8ae;border-radius:4px;background:white;font:14px system-ui';venue.onchange=render;
 $('.bar').append($('input'));$('input').oninput=render;
+const berlin=document.createElement('div');filters.after(berlin);
+const houses=['Staatsoper Unter den Linden','Deutsche Oper Berlin','Komische Oper Berlin','Philharmonie Berlin'];
+const calendars=["https://www.staatsoper-berlin.de/de/spielplan/werke/2026-2027/","https://deutscheoperberlin.de/de_DE/calendar","https://www.komische-oper-berlin.de/spielplan/kalender/","https://www.berliner-philharmoniker.de/konzerte/kalender/"];
 function choose(){city=[...document.querySelectorAll('nav button')].find(b=>encodeURIComponent(b.textContent)===location.hash.slice(1))?.textContent||'Paris';cat='Tout';genre='';venue.value='';$('input').value='';render()}
 function render(){
 document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key?b.dataset.key===cat:b.textContent===city));
@@ -29,7 +32,12 @@ for(let b of filters.querySelectorAll('button'))b.setAttribute('aria-pressed',b.
 let saved=venue.value;venue.replaceChildren();node(venue,'option','Tous les établissements').value='';
 for(let v of [...new Set(events.filter(e=>e.city===city&&(!genre||e.genres?.includes(genre))&&(cat==='Tout'||e.category===cat)).map(e=>e.venue))].sort((a,b)=>a.localeCompare(b,'fr')))node(venue,'option',v);
 venue.value=[...venue.options].some(o=>o.value===saved)?saved:'';
-let a=$('#agenda');a.replaceChildren();let rows=events.filter(e=>(!venue.value||venue.value===e.venue)&&e.city===city&&(!genre||e.genres?.includes(genre))&&(cat==='Tout'||e.category===cat)&&norm([e.title,e.description,e.venue].join(' ')).includes(norm($('input').value.trim()))).sort((a,b)=>a.date.match(/\d{4}-\d\d-\d\d/)[0].localeCompare(b.date.match(/\d{4}-\d\d-\d\d/)[0]));
+berlin.replaceChildren();
+if(city==='Berlin'&&(cat==='Tout'||cat==='Musique')){
+berlin.className='bar';berlin.style.cssText='--ink:#174e99;margin:16px 0';
+houses.forEach((v,i)=>{let b=node(berlin,'button',v);b.setAttribute('aria-pressed',venue.value===v);b.onclick=()=>{cat='Musique';genre='';$('input').value='';let target=venue.value===v?'':v;render();venue.value=target;render()};
+if(v===venue.value){let l=node(berlin,'a','Calendrier officiel ↗');l.href=calendars[i];l.target='_blank';l.rel='noopener noreferrer';l.style.margin='0 8px 0 0'}})}
+let a=$('#agenda');a.replaceChildren();let rows=events.filter(e=>(!venue.value||venue.value===e.venue)&&e.city===city&&(!genre||e.genres?.includes(genre))&&(cat==='Tout'||e.category===cat)&&norm([e.title,e.description,e.venue].join(' ')).includes(norm($('input').value.trim()))).sort((a,b)=>a.date.match(/\d{4}-\d\d-\d\d/)[0].localeCompare(b.date.match(/\d{4}-\d\d-\d\d/)[0])||(city==='Berlin'?a.description.slice(0,7).localeCompare(b.description.slice(0,7),'fr',{numeric:true}):0));
 $('#count').textContent=rows.length+' rendez-vous';if(!rows.length)a.textContent='Aucun rendez-vous pour cette sélection.';
 for(let [k,[label,col]] of Object.entries(cats)){let group=rows.filter(e=>e.category===k);if(!group.length)continue;
 let s=node(a,'section');s.style.setProperty('--ink',col);node(s,'h3',label+' · '+group.length);let g=node(s,'div');g.className='grid';
