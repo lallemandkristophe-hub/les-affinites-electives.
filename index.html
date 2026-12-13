@@ -12,22 +12,29 @@ fetch('edition.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
 let cat='Tout',city='Paris',today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),events=d.events.filter(e=>e.date.match(/\d{4}-\d\d-\d\d/g)?.at(-1)>=today);
 $('#stamp').textContent='Gazette culturelle européenne · '+fmt(d.updated);
 for(let c of new Set([...cities,...events.map(e=>e.city)])){let b=node($('nav'),'button',c);b.onclick=()=>{location.hash=encodeURIComponent(c)}}
-for(let [k,[label,col]] of Object.entries(cats)){let b=node($('.bar'),'button',label);b.dataset.key=k;b.style.setProperty('--ink',col);b.onclick=()=>{cat=k;render()}}
+for(let [k,[label,col]] of Object.entries(cats)){let b=node($('.bar'),'button',label);b.dataset.key=k;b.style.setProperty('--ink',col);b.onclick=()=>{cat=k;genre='';venue.value='';render()}}
+const genres=['Préclassique','Classique','Pop-rock'];
+let genre='';
+const filters=document.createElement('div');filters.className='bar';filters.style.margin='12px 0';$('.bar').after(filters);
+for(let name of ['',...genres]){let b=node(filters,'button',name||'Tous les genres');b.dataset.genre=name;b.style.setProperty('--ink','#174e99');b.onclick=()=>{genre=name;cat='Musique';venue.value='';render()}}
+node(filters,'span','Préclassique avant 1800 · Classique dès 1800').style.font='13px system-ui';
 const venue=node($('.bar'),'select');venue.setAttribute('aria-label','Filtrer par établissement');venue.style.cssText='max-width:100%;padding:9px;border:1px solid #bdb8ae;border-radius:4px;background:white;font:14px system-ui';venue.onchange=render;
 $('.bar').append($('input'));$('input').oninput=render;
-function choose(){city=[...document.querySelectorAll('nav button')].find(b=>encodeURIComponent(b.textContent)===location.hash.slice(1))?.textContent||'Paris';cat='Tout';$('input').value='';render()}
+function choose(){city=[...document.querySelectorAll('nav button')].find(b=>encodeURIComponent(b.textContent)===location.hash.slice(1))?.textContent||'Paris';cat='Tout';genre='';venue.value='';$('input').value='';render()}
 function render(){
 document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key?b.dataset.key===cat:b.textContent===city));
 $('h2').textContent=city;$('#note').textContent=city==='Paris'?'La sélection de la semaine — '+d.summary:'';
+filters.style.display=cat==='Musique'||cat==='Tout'?'flex':'none';
+for(let b of filters.querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.genre===genre);
 let saved=venue.value;venue.replaceChildren();node(venue,'option','Tous les établissements').value='';
-for(let v of [...new Set(events.filter(e=>e.city===city&&(cat==='Tout'||e.category===cat)).map(e=>e.venue))].sort((a,b)=>a.localeCompare(b,'fr')))node(venue,'option',v);
+for(let v of [...new Set(events.filter(e=>e.city===city&&(!genre||e.genres?.includes(genre))&&(cat==='Tout'||e.category===cat)).map(e=>e.venue))].sort((a,b)=>a.localeCompare(b,'fr')))node(venue,'option',v);
 venue.value=[...venue.options].some(o=>o.value===saved)?saved:'';
-let a=$('#agenda');a.replaceChildren();let rows=events.filter(e=>(!venue.value||venue.value===e.venue)&&e.city===city&&(cat==='Tout'||e.category===cat)&&norm([e.title,e.description,e.venue].join(' ')).includes(norm($('input').value.trim()))).sort((a,b)=>a.date.match(/\d{4}-\d\d-\d\d/)[0].localeCompare(b.date.match(/\d{4}-\d\d-\d\d/)[0]));
+let a=$('#agenda');a.replaceChildren();let rows=events.filter(e=>(!venue.value||venue.value===e.venue)&&e.city===city&&(!genre||e.genres?.includes(genre))&&(cat==='Tout'||e.category===cat)&&norm([e.title,e.description,e.venue].join(' ')).includes(norm($('input').value.trim()))).sort((a,b)=>a.date.match(/\d{4}-\d\d-\d\d/)[0].localeCompare(b.date.match(/\d{4}-\d\d-\d\d/)[0]));
 $('#count').textContent=rows.length+' rendez-vous';if(!rows.length)a.textContent='Aucun rendez-vous pour cette sélection.';
 for(let [k,[label,col]] of Object.entries(cats)){let group=rows.filter(e=>e.category===k);if(!group.length)continue;
 let s=node(a,'section');s.style.setProperty('--ink',col);node(s,'h3',label+' · '+group.length);let g=node(s,'div');g.className='grid';
 for(let e of group){let t=node(g,'article');if(e.image?.startsWith('https://')){let f=node(t,'figure'),im=node(f,'img');im.alt=e.title;im.loading='lazy';im.referrerPolicy='no-referrer';im.onerror=()=>f.remove();im.src=e.image;node(f,'figcaption',e.credit||e.venue)}
-node(t,'small',fmt(e.date));node(t,'h4',e.title);node(t,'strong',e.venue);node(t,'p',e.description);if(e.url.startsWith('https://')){let link=node(t,'a','Programme officiel ↗');link.href=e.url;link.target='_blank';link.rel='noopener noreferrer'}}}}
+node(t,'small',fmt(e.date));if(e.genres?.length){let label=node(t,"div",e.genres.join(" · "));label.style.cssText="font:600 14px system-ui;color:#174e99;margin-top:8px"}node(t,'h4',e.title);node(t,'strong',e.venue);node(t,'p',e.description);if(e.url.startsWith('https://')){let link=node(t,'a','Programme officiel ↗');link.href=e.url;link.target='_blank';link.rel='noopener noreferrer'}}}}
 window.onhashchange=choose;choose()
 }).catch(()=>$('#agenda').textContent='Édition indisponible. Rechargez la page dans quelques instants.')
 </script></html>
