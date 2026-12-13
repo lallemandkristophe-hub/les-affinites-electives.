@@ -4,7 +4,7 @@
 </style>
 <header><div class="meta" id="stamp">Gazette culturelle européenne</div><h1>Les Affinités <i>électives</i></h1></header>
 <nav aria-label="Destinations"></nav><main><div class="intro"><div><h2></h2><div class="meta" id="count"></div></div><p id="note"></p></div><div class="bar"><input type="search" placeholder="Œuvre, artiste, lieu…" aria-label="Rechercher dans cette ville"></div><div id="agenda" aria-live="polite">Chargement de la sélection…</div></main>
-<footer>Expositions le lundi · Musique le mardi · Théâtre et sélection éditoriale le vendredi · Horaires locaux. Vérifiez les séances et les places disponibles auprès des institutions. Les illustrations proviennent des sites indiqués sur les fiches. Gazette réalisée avec l’aide de l’intelligence artificielle.</footer>
+<footer>Actualisation chaque mercredi · Expositions, concerts et opéras, théâtre et sélection éditoriale · Horaires locaux. Vérifiez les séances et les places disponibles auprès des institutions. Les illustrations proviennent des sites indiqués sur les fiches. Gazette réalisée avec l’aide de l’intelligence artificielle.</footer>
 <script>
 const $=s=>document.querySelector(s), cats={'Tout':['Tout','#23241f'],'Musique':['Concerts & opéras','#174e99'],'Théâtre':['Théâtre','#aa282d'],'Expositions':['Expositions','#12684e']}, cities=['Paris','Londres','Bruxelles','Amsterdam','Berlin','Vienne','Madrid','Rome'], norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(), fmt=s=>s.replace(/\d{4}-\d\d-\d\d/g,v=>new Date(v+'T12:00:00Z').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}));
 function node(parent,tag,val){let n=document.createElement(tag);if(val)n.textContent=val;parent.append(n);return n}
