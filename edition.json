@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-13",
-  "summary": "De Paris à Londres, John Adams approche de ses 80 ans. Le 10 janvier, Simon Rattle dirige Harmonielehre au Barbican. Les 15 et 16 janvier, la Philharmonie de Paris lui consacre deux soirées. À Bruxelles, les décors de théâtre de Jean Brusselmans ouvrent un autre passage entre les arts.",
+  "summary": "Cette semaine à Paris, le Louvre rapproche les toiles de Zurbarán des sculptures polychromes de Valladolid. À Orsay et à l’Orangerie, deux expositions invitent à suivre Monet au fil des saisons. Le 17 décembre, Thomas Hengelbrock dirige Haendel au Théâtre des Champs-Élysées.",
   "events": [
     {
       "date": "2026-12-13",
@@ -423,6 +423,718 @@
       "description": "Le peintre maniériste florentin au Quirinal. Ouverture habituelle de 10 h à 20 h.",
       "category": "Expositions",
       "url": "https://scuderiequirinale.it/biglietti/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Zurbarán",
+      "venue": "Musée du Louvre",
+      "date": "2026-10-07–2027-01-25",
+      "description": "Le peintre espagnol, 1598–1664.",
+      "url": "https://www.louvre.fr/agenda/expositions/zurbaran",
+      "credit": "Francisco de Zurbarán · Museo Nacional Thyssen-Bornemisza, Madrid",
+      "image": "https://api-www.louvre.fr/sites/default/files/2026-06/sainte-casilda-francisco-de-zurbaran-huile-sur-toile-vers-1635-museo-nacional-thyssen-bornemisza-madrid.jpg"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Sculpter la couleur",
+      "venue": "Musée du Louvre",
+      "date": "2026-10-07–2027-01-25",
+      "description": "Sculptures polychromes de Valladolid.",
+      "url": "https://www.louvre.fr/agenda/expositions/sculpter-la-couleur",
+      "credit": "Musée du Louvre · Sculpter la couleur",
+      "image": "https://api-www.louvre.fr/sites/default/files/2026-06/V%C3%A9ronique%20HD.jpg"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Louvre Photo",
+      "venue": "Musée du Louvre",
+      "date": "2026-11-04–2027-05-03",
+      "description": "La photographie au Louvre.",
+      "url": "https://www.louvre.fr/agenda/expositions/louvre-photo"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "L’Eau primordiale",
+      "venue": "Musée du Louvre",
+      "date": "Jusqu’au 2027-03-15",
+      "description": "Leçons de Mésopotamie.",
+      "url": "https://www.louvre.fr/agenda/expositions/l-eau-primordiale-0"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "La donation Michel Lacoste",
+      "venue": "Musée du Louvre",
+      "date": "Jusqu’au 2027-01-11",
+      "description": "Orfèvrerie française de Mangot à Puiforcat.",
+      "url": "https://www.louvre.fr/agenda/expositions/la-donation-michel-lacoste-au-musee-du-louvre"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Gustave Le Gray",
+      "venue": "Musée d’Orsay",
+      "date": "Jusqu’au 2027-02-07",
+      "description": "Peintre photographe.",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/gustave-le-gray-peintre-photographe",
+      "credit": "Gustave Le Gray et Auguste Mestral · Musée d’Orsay",
+      "image": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/uat1d2f0hxopffk.jpg"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Claude Monet",
+      "venue": "Musée d’Orsay",
+      "date": "Jusqu’au 2027-01-24",
+      "description": "« Je passe ma vie à peindre ».",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions?l=0",
+      "credit": "Claude Monet, La Pie · Musée d’Orsay",
+      "image": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/fwv1cs4awt7jn7k.jpg"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Vertige",
+      "venue": "Musée d’Orsay",
+      "date": "Jusqu’au 2027-01-17",
+      "description": "Richard Peduzzi à Orsay.",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/vertige-richard-peduzzi-orsay",
+      "credit": "Charles Garnier, Gianni Gianese, Richard Peduzzi · Musée d’Orsay",
+      "image": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/ccy1cs3rl2egr34.jpg"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Jenny Holzer. J’ai vu",
+      "venue": "Musée d’Orsay",
+      "date": "2026-10-20–2027-02-21",
+      "description": "Textes lumineux et pierres gravées dans les collections.",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/jenny-holzer-jai-vu"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Auguste Bartholdi",
+      "venue": "Musée d’Orsay",
+      "date": "Jusqu’au 2027-01-31",
+      "description": "La Liberté éclairant le monde.",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions?l=0"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Monet, peindre le temps",
+      "venue": "Musée de l’Orangerie",
+      "date": "2026-09-30–2027-01-25",
+      "description": "Le temps et la lumière chez Monet.",
+      "url": "https://www.musee-orangerie.fr/fr/programme/agenda/expositions/monet-peindre-le-temps"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Mika Ninagawa avec EiM",
+      "venue": "Grand Palais",
+      "date": "2026-12-16–2027-03-21",
+      "description": "Alive with Shadows.",
+      "url": "https://www.grandpalais.fr/fr/programme"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Girls",
+      "venue": "Grand Palais",
+      "date": "2026-12-09–2027-03-21",
+      "description": "Adolescence, mode, rébellion.",
+      "url": "https://www.grandpalais.fr/fr/programme"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Le musée imaginaire d’Oli",
+      "venue": "Grand Palais",
+      "date": "2026-12-02–2027-02-21",
+      "description": "La sélection du musicien.",
+      "url": "https://www.grandpalais.fr/fr/programme"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Cezanne et nous",
+      "venue": "Grand Palais",
+      "date": "2026-09-23–2027-01-17",
+      "description": "La postérité du peintre aixois.",
+      "url": "https://www.grandpalais.fr/fr/programme"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Eva Gonzalès",
+      "venue": "Petit Palais",
+      "date": "2026-09-15–2027-01-24",
+      "description": "Parcours d’une artiste libre.",
+      "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Visionnaires",
+      "venue": "Petit Palais",
+      "date": "2026-10-20–2027-01-24",
+      "description": "Carte blanche à Prune Nourry. Entrée libre.",
+      "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/visionnaires"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Bruxelles 1900",
+      "venue": "Petit Palais",
+      "date": "2026-11-10–2027-04-25",
+      "description": "La scène bruxelloise au tournant du siècle.",
+      "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/bruxelles-1900"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Kerry James Marshall",
+      "venue": "Musée d’Art moderne de Paris",
+      "date": "2026-09-18–2027-01-24",
+      "description": "La figure noire dans la peinture américaine.",
+      "url": "https://www.mam.paris.fr/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Simone Fattal",
+      "venue": "Musée d’Art moderne de Paris",
+      "date": "2026-09-18–2027-01-24",
+      "description": "La pratique sculpturale de l’artiste.",
+      "url": "https://www.mam.paris.fr/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Prix Marcel Duchamp 2026",
+      "venue": "Musée d’Art moderne de Paris",
+      "date": "2026-10-02–2027-02-07",
+      "description": "Les artistes nommés exposent au sein des collections.",
+      "url": "https://www.mam.paris.fr/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Gustave Fayet, collectionneur et créateur",
+      "venue": "Fondation Louis Vuitton",
+      "date": "2026-10-09–2027-03-08",
+      "description": "Cycle Icônes de l’art moderne.",
+      "url": "https://www.fondationlouisvuitton.fr/fr/evenements/gustave-fayet-collectionneur-createur"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Remember Me",
+      "venue": "Bourse de Commerce – Pinault Collection",
+      "date": "2026-10-07–2027-01-18",
+      "description": "Bicentenaire de la photographie. La galerie Irving Penn ferme le 10 janvier.",
+      "url": "https://www.pinaultcollection.com/fr/boursedecommerce/remember-me"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Ibrahim Mahama",
+      "venue": "Fondation Cartier",
+      "date": "2026-10-22–2027-02-28",
+      "description": "Le Temps des récoltes.",
+      "url": "https://www.fondationcartier.com/programme/exposition/le-temps-des-recoltes-ibrahim-mahama"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Kurt Schwitters",
+      "venue": "Musée Picasso Paris",
+      "date": "Jusqu’au 2027-02-07",
+      "description": "Le chaos-monde, 1918–1948.",
+      "url": "https://www.museepicassoparis.fr/fr/agenda/kurt-schwitters-le-chaos-monde-1918-1948/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Picasso au prisme de Cahiers d’art",
+      "venue": "Musée Picasso Paris",
+      "date": "Jusqu’au 2027-01-03",
+      "description": "Parcours autour de la revue.",
+      "url": "https://www.museepicassoparis.fr/fr/agenda/salle-dossier-pablo-picasso-au-prisme-de-cahiers-dart/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Histoires de paysages",
+      "venue": "Musée Marmottan Monet",
+      "date": "2026-09-24–2027-01-31",
+      "description": "De Monet à Hockney, 1890–2026.",
+      "url": "https://www.marmottan.fr/actuellement/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Monet / Soriano",
+      "venue": "Musée Marmottan Monet",
+      "date": "2026-09-24–2027-01-31",
+      "description": "Cartographie du mont Kolsås.",
+      "url": "https://www.marmottan.fr/actuellement/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Éternel Tintoret",
+      "venue": "Musée Jacquemart-André",
+      "date": "2026-09-14–2027-01-24",
+      "description": "Le maître de la Renaissance vénitienne.",
+      "url": "https://www.musee-jacquemart-andre.com/fr/eternel-tintoret"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Andy Warhol",
+      "venue": "Musée du Luxembourg",
+      "date": "2026-09-16–2027-01-10",
+      "description": "La ligne et l’image.",
+      "url": "https://museeduluxembourg.fr/fr/actualite/ouverture-de-la-billetterie-pour-lexposition-andy-warhol-la-ligne-et-limage"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Le savoir en trompe-l’œil",
+      "venue": "Musée Guimet",
+      "date": "2026-09-16–2027-01-04",
+      "description": "Corée, XVIIIᵉ–XXᵉ siècle.",
+      "url": "https://www.guimet.fr/sites/default/files/2026-06/communique-de-presse-le-savoir-en-trompe-loeil.-coree-18e-20e-siecle.pdf#page=1"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Premières Nations",
+      "venue": "Musée du quai Branly – Jacques Chirac",
+      "date": "2026-09-29–2027-01-17",
+      "description": "Arts et cultures du nord-ouest de l’Amérique.",
+      "url": "https://www.quaibranly.fr/fr/expositions/premieres-nations"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Violence silencieuse",
+      "venue": "Musée du quai Branly – Jacques Chirac",
+      "date": "2026-11-10–2027-04-04",
+      "description": "Du mardi au dimanche à partir de 10 h 30.",
+      "url": "https://www.quaibranly.fr/fr/expositions/violence-silencieuse"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Toutes les colonnes n’ont pas un cœur de pierre",
+      "venue": "Palais de Tokyo",
+      "date": "2026-10-21–2027-01-10",
+      "description": "Installation au Palais de Tokyo.",
+      "url": "https://palaisdetokyo.com/exposition/toutes-les-colonnes-nont-pas-un-coeur-de-pierre/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Stan Douglas",
+      "venue": "Jeu de Paume",
+      "date": "2026-10-20–2027-01-10",
+      "description": "Parallax.",
+      "url": "https://jeudepaume.org/evenement/stan-douglas/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Stanley Greene",
+      "venue": "Jeu de Paume",
+      "date": "2026-12-04–2027-05-09",
+      "description": "Le parti de la révolte.",
+      "url": "https://jeudepaume.org/evenement/stanley-greene-tours/"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Turandot",
+      "venue": "Opéra Bastille",
+      "date": "2026-12-15",
+      "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Turandot",
+      "venue": "Opéra Bastille",
+      "date": "2026-12-18",
+      "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Turandot",
+      "venue": "Opéra Bastille",
+      "date": "2026-12-21",
+      "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Turandot",
+      "venue": "Opéra Bastille",
+      "date": "2026-12-24",
+      "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Turandot",
+      "venue": "Opéra Bastille",
+      "date": "2026-12-27",
+      "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-01-16",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-01-20",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-01-24",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-01-29",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-03",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-06",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-09",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-12",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-15",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-18",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-21",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-24",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Trouvère",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-27",
+      "description": "Giuseppe Verdi. Opéra en quatre parties.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-01-28",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-02",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-04",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-07",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-10",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-13",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-16",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-19",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-23",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Don Giovanni",
+      "venue": "Opéra Bastille",
+      "date": "2027-02-26",
+      "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Le Grand concert de Noël de Radio Classique",
+      "venue": "Théâtre des Champs-Élysées",
+      "date": "2026-12-13",
+      "description": "20 h.",
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/le-grand-concert-de-noel-de-radio-classique-1"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Orchestre de chambre de Paris",
+      "venue": "Théâtre des Champs-Élysées",
+      "date": "2026-12-17",
+      "description": "20 h. Haendel avec Thomas Hengelbrock et Jeanine De Bique.",
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-de-chambre-de-paris-90"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Les Siècles",
+      "venue": "Théâtre des Champs-Élysées",
+      "date": "2027-01-11",
+      "description": "20 h. Maxim Emelyanychev et Patricia Kopatchinskaja.",
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/les-siecles-8"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Orchestre de chambre de Paris",
+      "venue": "Théâtre des Champs-Élysées",
+      "date": "2027-01-21",
+      "description": "20 h. Mendelssohn et Schumann avec Dinis Sousa et Anastasia Kobekina.",
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-de-chambre-de-paris-91"
+    },
+    {
+      "city": "Paris",
+      "category": "Musique",
+      "title": "Orchestre National de France",
+      "venue": "Théâtre des Champs-Élysées",
+      "date": "2027-01-22",
+      "description": "20 h. Strauss et Beethoven sous la direction de Daniele Gatti.",
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-national-de-france-20"
+    },
+    {
+      "city": "Paris",
+      "category": "Théâtre",
+      "title": "Food Court",
+      "venue": "Odéon – Théâtre de l’Europe",
+      "date": "2026-12-04–2026-12-19",
+      "description": "Back to Back Theatre.",
+      "url": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/back-to-back-theatre-food-court-s26-27"
+    },
+    {
+      "city": "Paris",
+      "category": "Théâtre",
+      "title": "Seppuku. El funeral de Mishima",
+      "venue": "Odéon – Théâtre de l’Europe",
+      "date": "2027-01-19–2027-02-05",
+      "description": "Angélica Liddell. Japonais et espagnol surtitrés en français.",
+      "url": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/angelica-liddell-seppuku-el-funeral-de-mishima-s26-27"
+    },
+    {
+      "city": "Paris",
+      "category": "Théâtre",
+      "title": "Capri – L’Île des fugitifs",
+      "venue": "Odéon – Théâtre de l’Europe",
+      "date": "2027-02-24–2027-03-07",
+      "description": "Krystian Lupa adapte Curzio Malaparte. Polonais surtitré.",
+      "url": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/krystian-lupa-capri-wyspa-uciekinierow-s26-27"
+    },
+    {
+      "city": "Paris",
+      "category": "Théâtre",
+      "title": "Maldoror",
+      "venue": "Odéon – Ateliers Berthier",
+      "date": "2027-01-15–2027-02-06",
+      "description": "Julien Gosselin adapte Lautréamont et Roberto Bolaño.",
+      "url": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/julien-gosselin-maldoror-s26-27"
+    },
+    {
+      "city": "Paris",
+      "category": "Théâtre",
+      "title": "Salopes ! #1 – Avec Bastien",
+      "venue": "Petit Odéon",
+      "date": "2027-01-21–2027-02-05",
+      "description": "Simon-Élie Galibert adapte Mathieu Riboulet.",
+      "url": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/simon-elie-galibert-salopes-1-s26-27"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "title": "Van Eyck: The Portraits",
+      "venue": "National Gallery",
+      "date": "2026-11-21–2027-04-11",
+      "description": "Neuf portraits peints réunis à Londres.",
+      "url": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/van-eyck-the-portraits"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Her Story",
+      "venue": "Albertina",
+      "date": "Jusqu’au 2027-02-14",
+      "description": "Les femmes artistes de l’Albertina.",
+      "url": "https://albertina.at/en/exhibitions/women-artists-of-the-albertina/"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Picasso – Bacon",
+      "venue": "Albertina",
+      "date": "Jusqu’au 2027-01-31",
+      "description": "What It Feels Like to Be Human.",
+      "url": "https://www.albertina.at/en/exhibitions/picasso-bacon/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Expositions",
+      "title": "Gengis Khan",
+      "venue": "Museum für Vor- und Frühgeschichte",
+      "date": "2026-10-21–2027-04-18",
+      "description": "Le monde mongol à travers l’archéologie.",
+      "url": "https://www.smb.museum/ausstellungen/detail/dschingis-khan/"
     }
   ]
 }
