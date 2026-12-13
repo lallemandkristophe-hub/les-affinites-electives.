@@ -11,7 +11,10 @@
       "description": "18 h. Beethoven et Bruckner.",
       "url": "https://philharmoniedeparis.fr/fr/activite/concert-symphonique/29230-rotterdam-philharmonic-orchestra-lahav-shani?itemId=145559",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/LIxzSi4u/uploads/images/Martha-Argerich-by-Eduardus-Lee.jpg",
-      "credit": "Eduardus Lee"
+      "credit": "Eduardus Lee",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "2026-12-15",
@@ -22,7 +25,10 @@
       "description": "20 h. Répertoire de compositrices à redécouvrir.",
       "url": "https://philharmoniedeparis.fr/fr/activite/concert/29373-la-boite-pepites",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/414YZxTu/uploads/images/6b19441681ef9_boiteapepites.jpg",
-      "credit": "Presse"
+      "credit": "Presse",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "2026-12-15 – 2027-04-18",
@@ -44,7 +50,10 @@
       "description": "Alan Gilbert, Joshua Bell et Orchestre de Paris ; Bruch et Mahler. Annoncé complet.",
       "url": "https://philharmoniedeparis.fr/fr/activite/concert-symphonique/29626-orchestre-de-paris-alan-gilbert",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/yr02cf6W/uploads/images/69a802862a8de_Joshua-Bell-by-Phillip-Knott.jpg",
-      "credit": "Phillip Knott"
+      "credit": "Phillip Knott",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "2026-12-17",
@@ -55,7 +64,10 @@
       "description": "Seconde représentation du programme Bruch et Mahler. Annoncé complet.",
       "url": "https://philharmoniedeparis.fr/fr/activite/concert-symphonique/29626-orchestre-de-paris-alan-gilbert",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/3jXiLRyv/uploads/images/69a8011554712_Alan-Gilbert-by-Peter-Hundert.jpg",
-      "credit": "Peter Hundert"
+      "credit": "Peter Hundert",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "2026-12-18 – 2027-03-22",
@@ -119,7 +131,10 @@
       "description": "20 h. Simon Rattle et London Symphony Orchestra.",
       "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/E5iMQUSZ/uploads/images/John-Adams-by-Deborah-L-O-Grady.jpg",
-      "credit": "Deborah L. O’Grady"
+      "credit": "Deborah L. O’Grady",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "2027-01-16",
@@ -130,7 +145,10 @@
       "description": "20 h. Simon Rattle, London Symphony Orchestra et Víkingur Ólafsson.",
       "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/E5iMQUSZ/uploads/images/John-Adams-by-Deborah-L-O-Grady.jpg",
-      "credit": "Deborah L. O’Grady"
+      "credit": "Deborah L. O’Grady",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "2027-01-17",
@@ -141,7 +159,10 @@
       "description": "16 h. Opéra de Bizet en concert.",
       "url": "https://philharmoniedeparis.fr/fr/activite/opera-en-concert/29298-georges-bizet-les-pecheurs-de-perles",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/5g4gDilP/uploads/images/Orchestre-National-de-Lille-by-ONL.jpg",
-      "credit": "ONL"
+      "credit": "ONL",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "Jusqu’au 2027-01-17",
@@ -163,7 +184,10 @@
       "description": "Centenaire du pionnier de la musique concrète.",
       "url": "https://philharmoniedeparis.fr/fr/activite/concert/29353-nuit-pierre-henry",
       "image": "https://deneb.philharmoniedeparis.fr/uploads/images/cache/event_large/rc/3oKhcekP/uploads/images/Pierre-Henry-by-Anne-Selders.jpg",
-      "credit": "Anne Selders"
+      "credit": "Anne Selders",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "Jusqu’au 2027-01-25",
@@ -215,7 +239,10 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "Oratorio romantique.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "date": "2027-02-26",
@@ -224,7 +251,10 @@
       "venue": "Philharmonie de Paris",
       "city": "Paris",
       "description": "Seconde représentation.",
-      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27"
+      "url": "https://philharmoniedeparis.fr/fr/programmation/saison-26-27",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Londres",
@@ -235,7 +265,10 @@
       "category": "Musique",
       "url": "https://www.lso.co.uk/seasons/2026-27-season/",
       "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-61.jpg?gravity=&resize=16%2C10 ; rewritten summary of https://images.lso.co.uk/uploads/2026/03/Untitled-design-61.jpg?gravity=&resize=16,10",
-      "credit": "Mark Allan"
+      "credit": "Mark Allan",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Londres",
@@ -264,7 +297,10 @@
       "category": "Musique",
       "url": "https://www.bozar.be/fr/calendrier/belgian-national-orchestra-seal-thing-helseth",
       "image": "https://www.bozar.be/sites/default/files/styles/image_event_hero_mobile/public/media/images/False_203.jpg?h=e845b32d&itok=SKcKyNNy",
-      "credit": "Anna Julia Granberg"
+      "credit": "Anna Julia Granberg",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Bruxelles",
@@ -295,7 +331,10 @@
       "category": "Musique",
       "url": "https://www.concertgebouw.nl/concerten/45838790-amsterdam-sinfonietta-huub-van-der-lubbe",
       "image": "https://d35w1qwxagl33g.cloudfront.net/production/_1560x750_crop_center-center_none/Huub-van-der-Lubbe-c-Bob-Bronshoff.png?stamp=2603301112&tag=xs",
-      "credit": "Bob Bronshoff"
+      "credit": "Bob Bronshoff",
+      "genres": [
+        "Pop-rock"
+      ]
     },
     {
       "city": "Amsterdam",
@@ -326,7 +365,10 @@
       "venue": "Philharmonie Berlin",
       "description": "20 h · Christian Thielemann dirige la Staatskapelle Berlin. María Dueñas joue le Concerto en ré mineur pour violon et cordes.",
       "category": "Musique",
-      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57313/"
+      "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57313/",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Berlin",
@@ -355,7 +397,10 @@
       "venue": "Musikverein · Grande Salle",
       "description": "11 h 15 · Tugan Sokhiev dirige les Wiener Philharmoniker.",
       "category": "Musique",
-      "url": "https://spielplan.musikverein.at/spielplan?month=2027-01"
+      "url": "https://spielplan.musikverein.at/spielplan?month=2027-01",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Vienne",
@@ -375,7 +420,10 @@
       "category": "Musique",
       "url": "https://www.teatroreal.es/es/entradas",
       "image": "https://www.teatroreal.es/sites/default/files/espectaculos/CabeceraWeb_1920x550_OPERA_FEDORA.jpg",
-      "credit": "Teatro Real"
+      "credit": "Teatro Real",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Madrid",
@@ -404,7 +452,10 @@
       "venue": "Accademia Nazionale di Santa Cecilia",
       "description": "Riccardo Minasi dirige la Troisième Symphonie, Opferlied et Der glorreiche Augenblick.",
       "category": "Musique",
-      "url": "https://santacecilia.it/wp-content/uploads/2026/11/Natale_Sinfonica_26-27.pdf#page=3"
+      "url": "https://santacecilia.it/wp-content/uploads/2026/11/Natale_Sinfonica_26-27.pdf#page=3",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Rome",
@@ -765,7 +816,10 @@
       "venue": "Opéra Bastille",
       "date": "2026-12-15",
       "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -774,7 +828,10 @@
       "venue": "Opéra Bastille",
       "date": "2026-12-18",
       "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -783,7 +840,10 @@
       "venue": "Opéra Bastille",
       "date": "2026-12-21",
       "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -792,7 +852,10 @@
       "venue": "Opéra Bastille",
       "date": "2026-12-24",
       "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -801,7 +864,10 @@
       "venue": "Opéra Bastille",
       "date": "2026-12-27",
       "description": "Giacomo Puccini. Mise en scène de Robert Wilson.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/turandot",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -810,7 +876,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-01-16",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -819,7 +888,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-01-20",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -828,7 +900,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-01-24",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -837,7 +912,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-01-29",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -846,7 +924,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-03",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -855,7 +936,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-06",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -864,7 +948,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-09",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -873,7 +960,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-12",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -882,7 +972,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-15",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -891,7 +984,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-18",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -900,7 +996,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-21",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -909,7 +1008,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-24",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -918,7 +1020,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-27",
       "description": "Giuseppe Verdi. Opéra en quatre parties.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/le-trouvere",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -927,7 +1032,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-01-28",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -936,7 +1044,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-02",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -945,7 +1056,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-04",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -954,7 +1068,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-07",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -963,7 +1080,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-10",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -972,7 +1092,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-13",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -981,7 +1104,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-16",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -990,7 +1116,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-19",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -999,7 +1128,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-23",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -1008,7 +1140,10 @@
       "venue": "Opéra Bastille",
       "date": "2027-02-26",
       "description": "Wolfgang Amadeus Mozart. Livret de Lorenzo Da Ponte.",
-      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni"
+      "url": "https://www.operadeparis.fr/saison-26-27/opera/don-giovanni",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -1017,7 +1152,10 @@
       "venue": "Théâtre des Champs-Élysées",
       "date": "2026-12-13",
       "description": "20 h.",
-      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/le-grand-concert-de-noel-de-radio-classique-1"
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/le-grand-concert-de-noel-de-radio-classique-1",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -1026,7 +1164,10 @@
       "venue": "Théâtre des Champs-Élysées",
       "date": "2026-12-17",
       "description": "20 h. Haendel avec Thomas Hengelbrock et Jeanine De Bique.",
-      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-de-chambre-de-paris-90"
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-de-chambre-de-paris-90",
+      "genres": [
+        "Préclassique"
+      ]
     },
     {
       "city": "Paris",
@@ -1035,7 +1176,10 @@
       "venue": "Théâtre des Champs-Élysées",
       "date": "2027-01-11",
       "description": "20 h. Maxim Emelyanychev et Patricia Kopatchinskaja.",
-      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/les-siecles-8"
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/les-siecles-8",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -1044,7 +1188,10 @@
       "venue": "Théâtre des Champs-Élysées",
       "date": "2027-01-21",
       "description": "20 h. Mendelssohn et Schumann avec Dinis Sousa et Anastasia Kobekina.",
-      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-de-chambre-de-paris-91"
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-de-chambre-de-paris-91",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -1053,7 +1200,10 @@
       "venue": "Théâtre des Champs-Élysées",
       "date": "2027-01-22",
       "description": "20 h. Strauss et Beethoven sous la direction de Daniele Gatti.",
-      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-national-de-france-20"
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/orchestre/orchestre-national-de-france-20",
+      "genres": [
+        "Classique"
+      ]
     },
     {
       "city": "Paris",
@@ -1135,6 +1285,66 @@
       "date": "2026-10-21–2027-04-18",
       "description": "Le monde mongol à travers l’archéologie.",
       "url": "https://www.smb.museum/ausstellungen/detail/dschingis-khan/"
+    },
+    {
+      "title": "Bach · Oratorio de Noël",
+      "venue": "Théâtre des Champs-Élysées",
+      "description": "20 h. Les formations de Radio France. En allemand, surtitré.",
+      "city": "Paris",
+      "category": "Musique",
+      "date": "2026-12-18",
+      "genres": [
+        "Préclassique"
+      ],
+      "url": "https://www.theatrechampselysees.fr/saison-2026-27/musique-sacree/oratorio-de-noel-3"
+    },
+    {
+      "title": "Once Upon a Time: Bowie",
+      "venue": "Le Bataclan",
+      "description": "18 h. Hommage à David Bowie.",
+      "city": "Paris",
+      "category": "Musique",
+      "date": "2027-01-08",
+      "genres": [
+        "Pop-rock"
+      ],
+      "url": "https://www.bataclan.fr/evenement/once-upon-a-time-bowie_2027-01-08/"
+    },
+    {
+      "title": "Jesse Welles",
+      "venue": "Le Trianon",
+      "description": "19 h 30. Folk, americana et rock.",
+      "city": "Paris",
+      "category": "Musique",
+      "date": "2027-02-16",
+      "genres": [
+        "Pop-rock"
+      ],
+      "url": "https://www.letrianon.fr/en/event/jesse-welles/"
+    },
+    {
+      "title": "Zed Yun Pavarotti",
+      "venue": "L’Olympia",
+      "description": "20 h. Pop et rock français.",
+      "city": "Paris",
+      "category": "Musique",
+      "date": "2027-02-17",
+      "genres": [
+        "Pop-rock"
+      ],
+      "url": "https://www.olympiahall.com/agenda/zed-yun-pavarotti/"
+    },
+    {
+      "title": "Peaches",
+      "venue": "Le Trianon",
+      "description": "19 h 30. Électro et pop alternative.",
+      "city": "Paris",
+      "category": "Musique",
+      "date": "2027-02-19",
+      "genres": [
+        "Pop-rock"
+      ],
+      "url": "https://www.letrianon.fr/en/event/peaches/"
     }
   ]
 }
