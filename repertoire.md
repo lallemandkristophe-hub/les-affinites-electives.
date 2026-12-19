@@ -26,6 +26,11 @@ Museumsinsel, Neue Nationalgalerie, Hamburger Bahnhof, Gropius Bau, C/O Berlin, 
 Philharmonie Berlin (Großer Saal et Kammermusiksaal, Berliner Philharmoniker et invités), Konzerthaus, Staatsoper Unter den Linden, Deutsche Oper Berlin, Komische Oper Berlin (Schillertheater et autres scènes), Pierre Boulez Saal · Pop-rock : Columbiahalle, Uber Arena, Huxleys
 Berliner Ensemble, Schaubühne, Deutsches Theater, Volksbühne, Gorki
 
+## Fribourg-en-Brisgau (Freiburg im Breisgau, Allemagne)
+Augustinermuseum, Museum für Neue Kunst, Museum für Stadtgeschichte, Archäologisches Museum Colombischlössle, Kunstverein Freiburg
+Konzerthaus Freiburg, Theater Freiburg, Freiburger Barockorchester, Ensemble Recherche, Hochschule für Musik Freiburg, Freiburger Münster · Pop-rock : Jazzhaus, E-Werk, ZMF
+Theater Freiburg, Theater im Marienbad, Theater im E-Werk
+
 ## Vienne
 Albertina, Kunsthistorisches Museum, Belvedere, Leopold, mumok, MAK, Secession
 Musikverein, Konzerthaus, Staatsoper, Volksoper, Theater an der Wien · Pop-rock : Gasometer, Arena Wien, Stadthalle

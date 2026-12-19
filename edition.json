@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "summary": "Cette semaine à Paris, le Louvre rapproche les toiles de Zurbarán des sculptures polychromes de Valladolid. À Orsay et à l’Orangerie, deux expositions invitent à suivre Monet au fil des saisons. Le 17 décembre, Thomas Hengelbrock dirige Haendel au Théâtre des Champs-Élysées.",
   "events": [
     {
@@ -188,16 +188,6 @@
       "genres": [
         "Classique"
       ]
-    },
-    {
-      "date": "Jusqu’au 2027-01-25",
-      "category": "Expositions",
-      "title": "Marie-Antoinette et Louis XVI à Fontainebleau",
-      "venue": "Château de Fontainebleau",
-      "city": "Fontainebleau",
-      "description": "Arts décoratifs et intimité royale ; billet du château.",
-      "url": "https://www.chateaudefontainebleau.fr/exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-vivre/",
-      "image": "https://www.chateaudefontainebleau.fr/wp-content/uploads/2026/03/www.chateaudefontainebleau.fr-exposition-marie-antoinette-et-louis-xvi-a-fontainebleau-splendeur-et-douceur-de-vivre-mep12-marie-antoinette-affiche-a3-page-0001-724x1024.jpg.webp"
     },
     {
       "date": "Jusqu’au 2027-01-27",
@@ -6459,6 +6449,108 @@
       "date": "2026-12-16–2027-05-16",
       "description": "Redécouverte archéologique en Sabine. Mar.–dim. 10 h–18 h.",
       "url": "https://www.museobarracco.it/it/mostra-evento/le-sacre-fanciulle-del-rito-una-straordinaria-ri-scoperta-archeologica-dalla-sabina"
+    },
+    {
+      "date": "2026-11-14 — 2027-04-18",
+      "category": "Expositions",
+      "title": "Haar – Macht – Lust",
+      "venue": "Augustinermuseum",
+      "city": "Fribourg-en-Brisgau",
+      "description": "La chevelure dans l’art, entre signes de pouvoir, désir et affirmation de soi.",
+      "url": "https://museen.freiburg.de/museen/am/sonderausstellungen-am/vorschau/haar-macht-lust"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "Musique",
+      "title": "Concert du Nouvel An — Feeling Good",
+      "venue": "Konzerthaus Freiburg",
+      "city": "Fribourg-en-Brisgau",
+      "description": "17 h. De New York à Paris, le Philharmonisches Orchester Freiburg joue Gershwin sous la direction d’André de Ridder, avec Brandy Butler au chant.",
+      "url": "https://theater.freiburg.de/de_DE/programm/neujahrskonzert.1398881?event_date=17996166",
+      "genres": [
+        "Classique"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "20 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "20 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2027-01-03",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "19 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2027-01-09",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "20 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2027-01-10",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "19 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2027-01-21",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "20 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2027-01-29",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "20 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2027-02-05",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "20 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "date": "2027-02-14",
+      "category": "Théâtre",
+      "title": "Moby Dick oder der Wal",
+      "venue": "Theater Freiburg — Kleines Haus",
+      "city": "Fribourg-en-Brisgau",
+      "description": "19 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
+      "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
     }
   ]
 }
