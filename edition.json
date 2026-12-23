@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "summary": "Cette semaine à Paris, le Louvre rapproche les toiles de Zurbarán des sculptures polychromes de Valladolid. À Orsay et à l’Orangerie, deux expositions invitent à suivre Monet au fil des saisons. Le 17 décembre, Thomas Hengelbrock dirige Haendel au Théâtre des Champs-Élysées.",
+  "updated": "2026-12-23",
+  "summary": "À Paris, les bronzes et les jades du Sichuan entrent au musée Guimet le 23 décembre. Au Panthéon, les œuvres réunies par le Centre Pompidou dans Vies minuscules évoquent les vies anonymes jusqu’au 31 janvier.",
   "events": [
     {
       "date": "2026-12-13",
@@ -6551,6 +6551,1721 @@
       "city": "Fribourg-en-Brisgau",
       "description": "19 h. Théâtre d’objets et musique d’après Herman Melville, par le collectif Candlelight Dynamite. Mise en scène d’Alize Zandwijk. Durée 1 h 20.",
       "url": "https://theater.freiburg.de/de_DE/programm/moby-dick-oder-der-wal.1398879"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Trésors de Sanxingdui et Jinsha",
+      "date": "2026-12-23–2027-03-01",
+      "description": "Masques, bronzes monumentaux et jades des sites archéologiques du Sichuan.",
+      "venue": "Musée Guimet",
+      "url": "https://www.guimet.fr/sites/default/files/2026-12/communique_de_presse_sanxingdui_0.pdf#page=1"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Vija Celmins",
+      "date": "2026-09-30–2027-02-15",
+      "description": "Ciels étoilés et surfaces marines. De 9 h à 18 h, sauf le mardi.",
+      "venue": "Musée de l’Orangerie",
+      "url": "https://www.musee-orangerie.fr/fr/agenda/expositions/vija-celmins",
+      "image": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/jfo1cuwz5g0wd7k.jpg",
+      "credit": "© Vija Celmins, courtesy Matthew Marks Gallery / Aubane Favier – Fondation Cartier"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Bacon face à Picasso",
+      "date": "2027-01-12–2027-05-16",
+      "description": "Francis Bacon face à l’œuvre de Picasso. Du mardi au dimanche.",
+      "venue": "Musée Picasso Paris",
+      "url": "https://www.museepicassoparis.fr/fr/agenda/bacon-face-a-picasso-2/",
+      "image": "https://www.museepicassoparis.fr/wp-content/uploads/2026/12/BACON_affiches_40x60_logos-HD.jpg",
+      "credit": "© The Estate of Francis Bacon / Adagp, Paris et DACS 2027. Photo Hugh Lane Gallery"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Marie Laurencin",
+      "date": "2027-02-17–2027-07-04",
+      "description": "Parcours consacré à la peintre française.",
+      "venue": "Musée du Luxembourg",
+      "url": "https://museeduluxembourg.fr/fr/agenda/evenement/marie-laurencin"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Le Sentiment du Monde",
+      "date": "2027-01-19–2027-08-26",
+      "description": "Du mardi au dimanche de 10 h 30 à 19 h, jeudi jusqu’à 22 h.",
+      "venue": "Musée du quai Branly – Jacques Chirac",
+      "url": "https://www.quaibranly.fr/fr/expositions/le-sentiment-du-monde"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Vanuatu, archipel sous tension",
+      "date": "2026-10-22–2027-04-04",
+      "description": "Rivalités franco-britanniques dans les Nouvelles-Hébrides.",
+      "venue": "Musée du quai Branly – Jacques Chirac",
+      "url": "https://www.quaibranly.fr/fr/expositions/vanuatu-archipel-sous-tension"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Nicolas Flamel, alchimiste de papier",
+      "date": "2026-10-13–2027-01-24",
+      "description": "De l’écrivain public du XIVᵉ siècle à la légende alchimique.",
+      "venue": "Musée de Cluny",
+      "url": "https://billetterie.musee-moyenage.fr/fr/visit/186"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "William Klein – Revoir New York",
+      "date": "2027-01-26–2027-05-30",
+      "description": "Photographies et documents issus de l’atelier de William Klein.",
+      "venue": "Jeu de Paume",
+      "url": "https://jeudepaume.org/evenement/william-klein-revoir-new-york/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Le monde de Viktor&Rolf",
+      "date": "2027-01-28–2027-07-04",
+      "description": "Trente ans de haute couture.",
+      "venue": "Musée des Arts décoratifs",
+      "url": "https://madparis.fr/Le-monde-de-Viktor-Rolf-30-ans-de-haute-couture"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Un vestiaire à soi",
+      "date": "2026-09-26–2027-02-14",
+      "description": "Féminités dissidentes au XIXᵉ siècle. Mardi à dimanche de 10 h à 18 h, vendredi jusqu’à 21 h.",
+      "venue": "Palais Galliera",
+      "url": "https://www.palaisgalliera.paris.fr/expositions/un-vestiaire-soi-feminites-dissidentes-au-19e-siecle?trk=article-ssr-frontend-pulse_little-text-block",
+      "image": "https://www.palaisgalliera.paris.fr/sites/default/files/styles/576x/public/images/2026-06/Visuel%20deux%20femmes%20assises%2C%20BD.jpg.webp?itok=GLmHHsIn ; rewritten summary of https://www.palaisgalliera.paris.fr/sites/default/files/styles/576x/public/images/2026-06/Visuel%20deux%20femmes%20assises,%20BD.jpg.webp?itok=GLmHHsIn",
+      "credit": "© New York, Lesbian Herstory Archives"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Saison américaine",
+      "date": "2026-07-01–2027-03-14",
+      "description": "Les liens entre la France et les États-Unis dans les collections des Invalides. De 10 h à 18 h.",
+      "venue": "Musée de l’Armée",
+      "url": "https://www.musee-armee.fr/au-programme/cette-semaine-au-musee/detail/la-saison-americaine.html"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "De Gaulle avant de Gaulle",
+      "date": "2026-11-18–2027-06-20",
+      "description": "Les débuts de Charles de Gaulle avant l’appel du 18 juin. Historial, de 10 h à 18 h.",
+      "venue": "Musée de l’Armée",
+      "url": "https://www.musee-armee.fr/au-programme/cette-semaine-au-musee/detail/de-gaulle-avant-de-gaulle.html"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Une histoire du cinéma français",
+      "date": "2026-10-30–2027-03-21",
+      "description": "Héritages maghrébins. De 10 h à 17 h 30 en semaine sauf lundi, jusqu’à 19 h le week-end.",
+      "venue": "Palais de la Porte Dorée",
+      "url": "https://www.histoire-immigration.fr/programmation/expositions/une-histoire-du-cinema-francais"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Une histoire d’argent",
+      "date": "2026-11-20–2027-07-11",
+      "description": "De l’or aux cryptomonnaies, dans la salle des coffres de l’hôtel Gaillard.",
+      "venue": "Citéco",
+      "url": "https://www.citeco.fr/programmation/expositions"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Mille & Une Orchidées",
+      "date": "2027-02-04–2027-03-08",
+      "description": "Treizième édition dans les Grandes Serres.",
+      "venue": "Jardin des Plantes",
+      "url": "https://www.mnhn.fr/fr/exposition/mille-une-orchidees"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Claude Ponti, les enfants d’abord",
+      "date": "2027-02-03–2028-01-03",
+      "description": "Les univers de l’auteur et illustrateur. De 11 h à 19 h sauf le mardi.",
+      "venue": "Musée de l’Homme",
+      "url": "https://www.mnhn.fr/fr/exposition/claude-ponti-les-enfants-d-abord",
+      "image": "https://www.mnhn.fr/system/files/styles/medium/private/2026-12/ponti_blaise_kastatroffe_girafe%20reunie_p33.jpg.webp?itok=98adQSpz",
+      "credit": "© Claude Ponti"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Artistes au Muséum",
+      "date": "2026-09-23–2027-03-07",
+      "description": "Les collections d’art du Muséum national d’histoire naturelle pour ses 400 ans.",
+      "venue": "Grande Galerie de l’Évolution",
+      "url": "https://www.mnhn.fr/fr/expo-artistes"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Dina Vierny. L’art et la liberté",
+      "date": "2027-01-13–2027-05-02",
+      "description": "Modèle de Maillol, résistante, galeriste et fondatrice du musée.",
+      "venue": "Musée Maillol",
+      "url": "https://museemaillol.com/pages/exposition/dina-vierny-l-art-et-la-liberte"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Photographies japonaises de la Bibliothèque nationale de France",
+      "date": "Jusqu’au 2027-01-31",
+      "description": "Trois cents œuvres pour parcourir huit décennies de photographie japonaise.",
+      "venue": "BnF – François-Mitterrand",
+      "url": "https://www.bnf.fr/fr/agenda/photographies-japonaises-de-la-bibliotheque-nationale-de-france"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Ishiuchi Miyako – Textures du temps",
+      "date": "2027-02-03–2027-04-25",
+      "description": "Une rétrospective entre mémoire intime et histoire du Japon.",
+      "venue": "Maison européenne de la photographie",
+      "url": "https://www.mep-fr.org/actualite/deux-expositions-a-ne-pas-manquer-la-saison-prochaine-2/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Melissa Shook – Daily Self-Portraits, 1972-1973",
+      "date": "2027-02-03–2027-04-25",
+      "description": "La vie familiale et l’identité à travers la pratique quotidienne de l’autoportrait.",
+      "venue": "Maison européenne de la photographie",
+      "url": "https://www.mep-fr.org/actualite/deux-expositions-a-ne-pas-manquer-la-saison-prochaine-2/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Vies minuscules",
+      "date": "2026-09-24–2027-01-31",
+      "description": "Les collections du Centre Pompidou dans la nef. De 10 h à 18 h, lundi dès midi.",
+      "venue": "Panthéon",
+      "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/zfJ5Enx"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "title": "Vuillard, théâtres intimes",
+      "date": "2027-03-23–2027-07-25",
+      "description": "Édouard Vuillard et les scènes de la vie intérieure.",
+      "venue": "Musée d’Orsay",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/vuillard-theatres-intimes"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "venue": "Musée de Montmartre",
+      "title": "Le Cirque, fabrique de l’art moderne",
+      "date": "2026-10-16–2027-02-14",
+      "description": "La piste et les acrobates dans la peinture moderne. Ouvert tous les jours.",
+      "url": "https://museedemontmartre.fr/exposition/le-cirque-fabrique-de-l-art-moderne/"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "venue": "Musée des Arts et Métiers",
+      "title": "Les matériaux, demain",
+      "date": "2027-01-19–2027-06-20",
+      "description": "Les matériaux étudiés dans les laboratoires franciliens. Inclus dans le billet du musée.",
+      "url": "https://www.arts-et-metiers.net/musee/les-materiaux-demain"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "venue": "Musée des Arts et Métiers",
+      "title": "Lady Liberté",
+      "date": "2026-09-22–2027-08-01",
+      "description": "De la sueur, de l’audace, du génie. Les coulisses de la construction de la statue de la Liberté.",
+      "url": "https://www.arts-et-metiers.net/musee/lady-liberte-de-la-sueur-de-laudace-du-genie-0"
+    },
+    {
+      "city": "Paris",
+      "category": "Expositions",
+      "venue": "Musée des Arts et Métiers",
+      "title": "Zeus, le cheval métallique",
+      "date": "2025-12-17–2027-09-05",
+      "description": "Installation du cheval mécanique de la cérémonie d’ouverture des Jeux de Paris.",
+      "url": "https://www.arts-et-metiers.net/musee/zeus-le-cheval-metallique-au-muam"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "date": "2027-03-18–2027-08-01",
+      "venue": "National Gallery",
+      "title": "German Expressionism",
+      "description": "La peinture expressionniste allemande de 1900 à 1918.",
+      "url": "https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "date": "2027-03-12–2027-07-25",
+      "venue": "Wallace Collection",
+      "title": "Watteau",
+      "description": "Rêverie et réalisme dans l’œuvre d’Antoine Watteau.",
+      "url": "https://www.wallacecollection.org/whats-on/exhibitions-displays/watteau-reverie-and-realism/"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "date": "2027-02-05–2027-05-23",
+      "venue": "Courtauld Gallery",
+      "title": "Paula Rego – Dog Woman",
+      "description": "La série consacrée à la femme-chien.",
+      "url": "https://courtauld.ac.uk/about-us/press-office/press-releases/the-courtauld-gallery-announces-2027-exhibition-programme/"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "date": "2027-02-05–2027-05-16",
+      "venue": "Courtauld Gallery",
+      "title": "Drawing in the Age of Bruegel",
+      "description": "Nouvelles découvertes dans la collection de dessins.",
+      "url": "https://courtauld.ac.uk/about-us/press-office/press-releases/the-courtauld-gallery-announces-2027-exhibition-programme/"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "date": "2027-02-05–2027-05-23",
+      "venue": "Courtauld Gallery",
+      "title": "Paula Rego – Pendle Witches",
+      "description": "Le cycle des sorcières de Pendle dans le Project Space.",
+      "url": "https://courtauld.ac.uk/about-us/press-office/press-releases/the-courtauld-gallery-announces-2027-exhibition-programme/"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "date": "2027-03-17–2027-09-05",
+      "venue": "Whitechapel Gallery",
+      "title": "Through Holes in the Clouds",
+      "description": "Les artistes et l’imaginaire postcolonial.",
+      "url": "https://www.whitechapelgallery.org/exhibitions/through-holes-in-the-clouds/"
+    },
+    {
+      "city": "Londres",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-02-14",
+      "venue": "Whitechapel Gallery",
+      "title": "Cecilia Vicuña – Living Threads",
+      "description": "Le fil dans le travail de l’artiste chilienne.",
+      "url": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna/"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2026-09-05–2027-01-03",
+      "venue": "WIELS",
+      "title": "Ali Cherri – Soul Witness",
+      "description": "Vidéos, sculptures et aquarelles sur le pouvoir des institutions.",
+      "url": "https://wiels.org/fr/exhibitions/soul-witness"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2027-02-26–2027-04-25",
+      "venue": "WIELS",
+      "title": "Orso Caël",
+      "description": "À l’ombre la pupille.",
+      "url": "https://wiels.org/fr/blog/expositions-wiels-2027"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-03-07",
+      "venue": "Design Museum Brussels",
+      "title": "Shaping the Possible",
+      "description": "L’œuvre du designer Pierre Lallemand.",
+      "url": "https://designmuseum.brussels/en/shaping-the-possible-pierre-lallemand-designer/",
+      "image": "https://designmuseum.brussels/wp-content/uploads/2026/05/Shaping-the-Possible-Design-Museum-Brussels-%C2%A9-Claire-Bourguin-and-production-Liophotography_38-1536x1025.jpg",
+      "credit": "Design Museum Brussels © Claire-Bourguin et Liophotography"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2026-10-16–2027-03-07",
+      "venue": "Design Museum Brussels",
+      "title": "Identita",
+      "description": "Un siècle de graphisme tchèque.",
+      "url": "https://designmuseum.brussels/identita-the-story-of-czech-graphic-design/"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2026-06-18–2027-01-24",
+      "venue": "Villa Empain",
+      "title": "Shape of absence",
+      "description": "Hrair Sarkissian et Iconem évoquent les destructions du patrimoine syrien.",
+      "url": "https://villaempain.com/en/agenda/"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2026-10-22–2027-03-19",
+      "venue": "Villa Empain",
+      "title": "Soleil Noir",
+      "description": "Léon Spilliaert dialogue avec Ensor et Borremans.",
+      "url": "https://villaempain.com/en/agenda/"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2027-02-11–2027-05-12",
+      "venue": "Villa Empain",
+      "title": "TECHnotOXIC",
+      "description": "Exposition de la Fondation Boghossian.",
+      "url": "https://villaempain.com/en/agenda/"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-08-29",
+      "venue": "Train World",
+      "title": "Fashion & Trains",
+      "description": "La mode et les chemins de fer au centenaire de la SNCB.",
+      "url": "https://trainworld.be/expo/fashion-trains/"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2026-11-26–2027-05-31",
+      "venue": "Train World",
+      "title": "Ferrea Via",
+      "description": "Didier Verriest photographie le patrimoine ferroviaire belge. Fin annoncée le 31 mai au calendrier et le 28 mars dans le descriptif. À confirmer.",
+      "url": "https://trainworld.be/fr/expo/ferrea-via/"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2026-10-16–2027-05-17",
+      "venue": "Centre belge de la bande dessinée",
+      "title": "Mangatopia",
+      "description": "Trente ans de mangas aux éditions Kana.",
+      "url": "https://www.comicscenter.net/the-great-temporary-exhibitions/mangatopia"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2027-02-05–2027-03-07",
+      "venue": "Atoma Art Center",
+      "title": "Analog Futures",
+      "description": "Louise Charlier. Du mercredi au dimanche de 12 h à 18 h.",
+      "url": "https://botanique.be/en/exposition/analog-futures-louise-charlier-2027"
+    },
+    {
+      "city": "Bruxelles",
+      "category": "Expositions",
+      "date": "2027-02-05–2027-03-07",
+      "venue": "Atoma Art Center",
+      "title": "Nationale Expo Nationale",
+      "description": "De 12 h à 18 h. Billet commun avec Analog Futures.",
+      "url": "https://botanique.be/en/exposition/nationale-expo-nationale-2027"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-03-21",
+      "venue": "Rijksmuseum",
+      "title": "WORN",
+      "description": "Vêtements transmis et réparés au fil des générations.",
+      "url": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/worn"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2027-02-12–2027-05-23",
+      "venue": "Rijksmuseum",
+      "title": "Tekenen!",
+      "description": "Plus de cent dessins néerlandais de collections européennes et américaines.",
+      "url": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/tekenen"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2027-01-22–2027-06-06",
+      "venue": "Museum Rembrandthuis",
+      "title": "Rembrandts Vakmanschap",
+      "description": "Les techniques de Rembrandt autour de La Leçon d’anatomie.",
+      "url": "https://www.rembrandthuis.nl/de/tentoonstelling/rembrandts-vakmanschap/ ; rewritten summary of https://www.rembrandthuis.nl/de/ausstellungen/rembrandts-kunstfertigkeit/"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2026-12-04–2027-07-04",
+      "venue": "Allard Pierson",
+      "title": "Wit speelt Zwart",
+      "description": "Le blackface dans le spectacle néerlandais.",
+      "url": "https://www.allardpierson.nl/agenda/wit-speelt-zwart"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-04-11",
+      "venue": "Allard Pierson",
+      "title": "De kunst van het transformeren",
+      "description": "L’art de la transformation.",
+      "url": "https://www.allardpierson.nl/agenda/de-kunst-van-het-transformeren"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-01-24",
+      "venue": "Allard Pierson",
+      "title": "Het Verhalenkabinet",
+      "description": "Change the world, not us.",
+      "url": "https://www.allardpierson.nl/agenda/verhalenkabinet-change-the-world-not-us"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-03-31",
+      "venue": "Allard Pierson",
+      "title": "Doe het zelf! Op cassette",
+      "description": "La cassette audio et la création indépendante.",
+      "url": "https://www.allardpierson.nl/agenda/in-de-studio-doe-het-zelf-op-cassette"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2026-11-06–2027-03-07",
+      "venue": "Stadsarchief Amsterdam",
+      "title": "Meesterwerk Amsterdam",
+      "description": "Vues de la ville au XVIIᵉ siècle.",
+      "url": "https://www.amsterdammuseum.nl/tentoonstelling/meesterwerk-amsterdam/276334",
+      "image": "https://d2br2sdzi79xvz.cloudfront.net/m/eyJrZXkiOiJpbWFnZXMvZXhoaWJpdGlvbi9KYW4tdmFuLUtlc3NlbC1EYW0tMTc5NDMxMjY0OS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjQ4MCwiZml0IjoiY292ZXIifX0sImZvcm1hdCI6IndlYnAiLCJxdWFsaXR5Ijo4MiwidiI6IjE3ODc1Nzc5MDcifQ?s=9483e9a88a61271881ee03f191a3d70e683905463a1a4cbcf72172faa78a56c7",
+      "credit": "Jan van Kessel, De Dam gezien naar het westen, 1668. De Nederlandsche Bank"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2026-10-16–2027-04-04",
+      "venue": "Huis Willet-Holthuysen",
+      "title": "Plantage aan de gracht",
+      "description": "Commerce colonial et histoire de l’Herengracht.",
+      "url": "https://www.amsterdammuseum.nl/tentoonstelling/plantage-aan-de-gracht/268300"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2027-02-20–2027-08-22",
+      "venue": "Eye Filmmuseum",
+      "title": "Viva Varda!",
+      "description": "Agnès Varda à travers ses films, photographies et objets personnels.",
+      "url": "https://www.eyefilm.nl/programma/agnes-varda/1723951"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2026-09-11–2027-01-31",
+      "venue": "Stedelijk Museum",
+      "title": "Yayoi Kusama",
+      "description": "De 10 h à 18 h. Rétrospective.",
+      "url": "https://www.museum.nl/nl/stedelijk-museum-amsterdam/tentoonstelling/yayoi-kusama"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "Jusqu’au 2027-01-17",
+      "venue": "Stedelijk Museum",
+      "title": "Adam Pendleton",
+      "description": "Some Wild Kind of Language. De 10 h à 18 h.",
+      "url": "https://www.museum.nl/nl/stedelijk-museum-amsterdam/tentoonstelling/adam-pendleton-some-wild-kind-of-language"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2027-01-15–2027-07-30",
+      "venue": "Museum Het Schip",
+      "title": "Bright New World",
+      "description": "L’école d’Amsterdam rencontre l’art contemporain.",
+      "url": "https://www.museum.nl/nl/museum-het-schip/tentoonstelling/bright-new-world-de-kracht-van-verbeelding"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2026-06-12–2027-01-10",
+      "venue": "Nxt Museum",
+      "title": "Pioneers of Media Art",
+      "description": "Les débuts de la galerie vidéo MonteVideo.",
+      "url": "https://nxtmuseum.com/exhibition/pioneers-of-media-art"
+    },
+    {
+      "city": "Amsterdam",
+      "category": "Expositions",
+      "date": "2026-10-10–2027-08-22",
+      "venue": "Wereldmuseum Amsterdam",
+      "title": "Disco",
+      "description": "Une histoire de la culture disco.",
+      "url": "https://amsterdam.wereldmuseum.nl/nl/zien-en-doen/tentoonstellingen/disco"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Voll unfair!",
+      "venue": "Museum Natur und Mensch",
+      "date": "2026-05-20–2027-01-03",
+      "description": "Du cacao au ciment, les effets des marchés mondiaux sur les communautés locales.",
+      "url": "https://museen.freiburg.de/museen/mnm/sonderausstellungen-mnm"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Exil Türkei, 1933–1945",
+      "venue": "Dokumentationszentrum Nationalsozialismus",
+      "date": "2026-11-13–2027-01-31",
+      "description": "Portraits de personnes réfugiées en Turquie pendant le nazisme.",
+      "url": "https://museen.freiburg.de/museen/dzns/sonderausstellungen"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Max Klinger",
+      "venue": "Augustinermuseum – Haus der Graphischen Sammlung",
+      "date": "2026-11-28–2027-03-14",
+      "description": "Eaux-fortes et dessins du musée des Beaux-Arts de Leipzig.",
+      "url": "https://museen.freiburg.de/museen/am/sonderausstellungen-am"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Zukunfts(t)räume – Museum im Wandel",
+      "venue": "Augustinermuseum",
+      "date": "2026-02-28–2027-03-21",
+      "description": "L’avenir du musée dans l’espace FREI_Raum.",
+      "url": "https://museen.freiburg.de/museen/am/sonderausstellungen-am"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Freundschaftsspiel. Nizza : Freiburg",
+      "venue": "Museum für Neue Kunst",
+      "date": "2026-10-30–2027-02-28",
+      "description": "Dialogue avec le musée d’art naïf de Nice. Mar.–dim. 10 h–17 h, jeudi jusqu’à 19 h.",
+      "url": "https://museen.freiburg.de/museen/mnk"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Archäolabor",
+      "venue": "Archäologisches Museum Colombischlössle",
+      "date": "2026-12-17–2027-11-07",
+      "description": "Les méthodes scientifiques qui révèlent l’histoire des objets archéologiques.",
+      "url": "https://museen.freiburg.de/museen2024/archaeolabor"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Kunst trifft Natur",
+      "venue": "Waldhaus Freiburg",
+      "date": "Jusqu’au 2027-03-21",
+      "description": "Entrée libre. Fermé en janvier. En février et mars, mar.–ven. 10 h–17 h, dimanche et jours fériés 12 h–17 h.",
+      "url": "https://visit.freiburg.de/kunst-trifft-natur-3"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Regionale 27 – Deflate",
+      "venue": "E-WERK",
+      "date": "2026-11-28–2027-01-17",
+      "description": "Jeu.–ven. 17 h–20 h, sam. 14 h–20 h, dim. 14 h–18 h. Fermé du 24 au 26 décembre et le 1er janvier.",
+      "url": "https://ewerk-freiburg.de/veranstaltungen/regionale-27-ausstellung"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Regionale 27",
+      "venue": "Kunstverein Freiburg",
+      "date": "2026-11-28–2027-01-03",
+      "description": "Entrée libre. Mer.–ven. 15 h–19 h, week-end 12 h–18 h. Fermé du 24 au 26 décembre et du 31 décembre au 1er janvier.",
+      "url": "https://regionale.org/institutionen/"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Regionale 27",
+      "venue": "DELPHI_space",
+      "date": "2026-11-27–2027-01-03",
+      "description": "Exposition collective. Derniers jours accessibles les 2 et 3 janvier, 15 h–18 h.",
+      "url": "https://regionale.org/institutionen/"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Regionale 27",
+      "venue": "T66 Kulturwerk",
+      "date": "2026-11-29–2027-01-10",
+      "description": "Fulvio de Pellegrin, Nancy Gelman, Mäkka et Martin Schultz. Fermé du 24 décembre au 6 janvier. Jeu., ven. et dim. 13 h–17 h.",
+      "url": "https://regionale.org/institutionen/"
+    },
+    {
+      "city": "Fribourg-en-Brisgau",
+      "category": "Expositions",
+      "title": "Jeremy Palluce – Brésil ou pas…",
+      "venue": "E-WERK",
+      "date": "2027-01-29–2027-03-14",
+      "description": "Exposition personnelle sur la reconnaissance et les hiérarchies, galerie 2.",
+      "url": "https://ewerk-freiburg.de/veranstaltungen/ggk-jeremy-palluce-elisabeth-bereznicki-ausstellungszeiten"
+    },
+    {
+      "city": "Berlin",
+      "category": "Expositions",
+      "title": "Klangkörper",
+      "venue": "Bode-Museum",
+      "date": "2026-11-24–2027-03-07",
+      "description": "Une intervention musicale fait dialoguer instruments et œuvres du musée.",
+      "url": "https://www.smb.museum/museen-einrichtungen/museumsinsel-berlin/ausstellungen/vorschau/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Expositions",
+      "title": "Böcklin – Jenseits des Mythos",
+      "venue": "Alte Nationalgalerie",
+      "date": "2027-03-19–2027-08-01",
+      "description": "Le peintre suisse Arnold Böcklin au-delà de ses sujets mythologiques.",
+      "url": "https://www.smb.museum/museen-einrichtungen/museumsinsel-berlin/ausstellungen/detail/boecklin/",
+      "image": "https://www.smb.museum/typo3temp/assets/_processed_/8/4/csm_ANG_Boecklin_Selbstbildnis_2026_xl_ca90c4d83b.jpg",
+      "credit": "Staatliche Museen zu Berlin, Nationalgalerie / Andres Kilger"
+    },
+    {
+      "city": "Berlin",
+      "category": "Expositions",
+      "title": "Schatten Reich",
+      "venue": "Neue Nationalgalerie",
+      "date": "2027-01-29–2027-05-02",
+      "description": "Une autre histoire de l’art allemand entre 1933 et 1945.",
+      "url": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/detail/schatten-reich/"
+    },
+    {
+      "city": "Berlin",
+      "category": "Expositions",
+      "title": "Ursula Böhmer – Travelogue",
+      "venue": "Haus am Kleistpark",
+      "date": "2027-01-15–2027-03-29",
+      "description": "Animaux et plantes photographiés en noir et blanc argentique.",
+      "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1750500.php"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Prunella Clough",
+      "venue": "mumok",
+      "date": "2027-03-20–2027-08-08",
+      "description": "Une rétrospective de l’artiste britannique.",
+      "url": "https://www.mumok.at/ausstellungen/prunella-clough"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Mark Leckey",
+      "venue": "mumok",
+      "date": "2027-03-20–2027-08-08",
+      "description": "Le viaduc autoroutier de son enfance revient dans l’œuvre de l’artiste.",
+      "url": "https://www.mumok.at/ausstellungen/mark-leckey"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Yves Saint Laurent and Photography",
+      "venue": "Foto Arsenal Wien",
+      "date": "2027-01-23–2027-05-23",
+      "description": "La photographie dans l’univers du couturier.",
+      "url": "https://www.fotoarsenalwien.at/de/ausstellung/yves-saint-laurent-and-photography"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Jojo Gronostay – Models",
+      "venue": "Foto Arsenal Wien",
+      "date": "2027-01-23–2027-05-23",
+      "description": "La série photographique Models.",
+      "url": "https://www.fotoarsenalwien.at/de/ausstellung/jojo-gronostay"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Zanele Muholi – We Are Here",
+      "venue": "Foto Arsenal Wien",
+      "date": "2026-09-19–2027-01-10",
+      "description": "Le portrait photographique selon Zanele Muholi.",
+      "url": "https://www.fotoarsenalwien.at/de/ausstellung/zanele-muholi"
+    },
+    {
+      "city": "Vienne",
+      "category": "Expositions",
+      "title": "Eric Asamoah – As Our Hearts Bow",
+      "venue": "Foto Arsenal Wien",
+      "date": "2026-09-19–2027-01-10",
+      "description": "Une série du photographe Eric Asamoah.",
+      "url": "https://www.fotoarsenalwien.at/de/ausstellung/eric-asamoah-as-our-hearts-bow"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Shards",
+      "venue": "Aresti Cervera",
+      "description": "Exposition de Patricia Treib.",
+      "date": "2026-12-02–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Untitled",
+      "venue": "Galería MPA / House",
+      "description": "Exposition de Nicolás Ortigosa, Ignacio Uriarte.",
+      "date": "2026-12-03–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Antes de que todo vuelva a parecer ordinario",
+      "venue": "Parra & Romero",
+      "description": "Exposition de Almudena Lobera.",
+      "date": "2026-12-03–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Principio de acción / MMT",
+      "venue": "FORMATOCOMODO",
+      "description": "Exposition de Tania Blanco.",
+      "date": "2026-12-03–2027-02-05",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Cien años, tres meses y tres días",
+      "venue": "Prats Nogueras Blanchard",
+      "description": "Exposition de Robert Filliou.",
+      "date": "2026-12-03–2027-02-06",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "La intimidad de la casa",
+      "venue": "ALZUETA GALLERY",
+      "description": "Exposition de Maria Yelletisch.",
+      "date": "2026-12-03–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Corolario",
+      "venue": "Espacio Mínimo",
+      "description": "Exposition de Norbert Bisky.",
+      "date": "2026-12-04–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "De objeto a sujeto",
+      "venue": "T20",
+      "description": "Exposition de Inma Liñana.",
+      "date": "2026-11-05–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Después de los días",
+      "venue": "Fernández-Braso",
+      "description": "Exposition de Pablo Genovés.",
+      "date": "2026-11-05–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Sin instrucciones",
+      "venue": "Galería BAT Alberto Cornejo",
+      "description": "Exposition de Diego Benéitez.",
+      "date": "2026-11-05–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Natural",
+      "venue": "Galería Elvira González",
+      "description": "Exposition de Dana Powell.",
+      "date": "2026-11-05–2027-01-16",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Sin Título",
+      "venue": "Galería MPA / Room",
+      "description": "Exposition de Nicolás Ortigosa, Ignacio Uriarte.",
+      "date": "2026-11-05–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "SOLO HASTA QUE LA MIRAMOS",
+      "venue": "1 MIRA MADRID",
+      "description": "Exposition de Prudencio Irazabal.",
+      "date": "2026-11-05–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Querer ser hoja",
+      "venue": "Galería silvestre",
+      "description": "Exposition de Ânia Pais / Ángela Rodríguez.",
+      "date": "2026-11-05–2027-02-06",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "El Sendimento de la Línea",
+      "venue": "Juan Silió",
+      "description": "Exposition de Antonio Mesones.",
+      "date": "2026-11-05–2027-02-06",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Desde dentro",
+      "venue": "Xavier Fiol / XF Proyectos",
+      "description": "Exposition de Rebeca Morey.",
+      "date": "2026-11-05–2027-01-16",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "INVENTADO LA IMAGEN DE LA VIDA MISMA: POLÍTICOS, INCENDIOS Y GENTE",
+      "venue": "F2 galería",
+      "description": "Exposition de Simeón Saiz Ruiz.",
+      "date": "2027-01-09–2027-02-06",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Bajo la piel del agua",
+      "venue": "2 MIRA ARCHIV",
+      "description": "Exposition de Clemente Bernad.",
+      "date": "2026-09-10–2027-01-31",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Archivo Niñas",
+      "venue": "MEMORIA (Centro)",
+      "description": "Exposition de Paz Errázuriz.",
+      "date": "2026-12-10–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Manuel Padorno. Una meditación transatlántica.",
+      "venue": "Leandro Navarro",
+      "description": "Exposition de Manuel Padorno.",
+      "date": "2026-11-12–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Cardinal Directions",
+      "venue": "Max Estrella",
+      "description": "Exposition de Jessica Stockholder.",
+      "date": "2026-11-12–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "La cosa dice",
+      "venue": "Maisterra",
+      "description": "Exposition de Elena Mendizabal.",
+      "date": "2026-11-13–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Verse expuest_",
+      "venue": "Freijo Gallery",
+      "description": "Exposition de Rocío Garriga.",
+      "date": "2026-11-13–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Cuento de invierno",
+      "venue": "Fernando Pradilla",
+      "description": "Exposition de Silvia Cosío.",
+      "date": "2027-01-14–2027-02-20",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Tic tac tacón",
+      "venue": "Belmonte",
+      "description": "Exposition de Julia Creuheras.",
+      "date": "2026-11-14–2027-01-16",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "lo que ocurre mientras seguimos con nuestros quehaceres",
+      "venue": "Galería Elba Benítez",
+      "description": "Exposition de Violeta Maya.",
+      "date": "2026-11-14–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "ANDRÉ BUTZER / JOSEF ZEKOFF",
+      "venue": "Ehrhardt Flórez",
+      "description": "Exposition de André Butzer, Josef Zekoff.",
+      "date": "2026-11-14–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "We accept her, one of us!",
+      "venue": "Galería Daniel Cuevas",
+      "description": "Exposition de Nassra Musa.",
+      "date": "2026-11-14–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Calculadora de Derrotas",
+      "venue": "Sabrina Amrani",
+      "description": "Exposition de Gabriela Bettini.",
+      "date": "2026-11-14–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Querida Lore,",
+      "venue": "Travesia Cuatro",
+      "description": "Exposition de Eleonore Koch.",
+      "date": "2026-11-14–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Buffer Studies",
+      "venue": "Travesia Cuatro",
+      "description": "Exposition de Claudia Pagès Rabal.",
+      "date": "2026-11-14–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Los fantasmas en las formas",
+      "venue": "The RYDER",
+      "description": "Exposition de Álvaro Perdices.",
+      "date": "2026-11-14–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Bric-à-brac y otras historias",
+      "venue": "Espacio Valverde",
+      "description": "Exposition de Nuno Gil.",
+      "date": "2026-12-17–2027-02-10",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "García-Ramos. Entrando en Polémica [1976-2026]",
+      "venue": "José de la Mano",
+      "description": "Exposition de Pedro García-Ramos.",
+      "date": "2026-12-17–2027-02-12",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "NATURE HAS OTHER PLANS",
+      "venue": "ARMA Gallery",
+      "description": "Exposition collective.",
+      "date": "2026-12-17–2027-02-27",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "WOOD AS A LANGUAGE",
+      "venue": "Gerhardt Braun Gallery",
+      "description": "Exposition de Martín Mas, Maxim Wakultschik, Lars Zech.",
+      "date": "2026-12-17–2027-02-20",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Julio González - Roberta González",
+      "venue": "Galería Guillermo de Osma",
+      "description": "Exposition de Julio González, Roberta González.",
+      "date": "2026-11-19–2027-02-05",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Mule",
+      "venue": "The Goma",
+      "description": "Exposition de Roisin Byrne.",
+      "date": "2026-11-19–2027-01-17",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Juan Giralt: símbolo y visión",
+      "venue": "Cayón",
+      "description": "Exposition de Juan Giralt.",
+      "date": "2026-11-19–2027-01-05",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "MUTATIO",
+      "venue": "Yusto Giner",
+      "description": "Exposition de Miguel Scheroff.",
+      "date": "2026-12-19–2027-02-14",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Standard Sculptures",
+      "venue": "La Cometa",
+      "description": "Exposition de Alejandro Sanchez.",
+      "date": "2026-11-21–2027-01-30",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "The Kind We Become",
+      "venue": "Sabrina Amrani Projects",
+      "description": "Exposition de Wardha Shabbir.",
+      "date": "2026-11-21–2027-02-06",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Latidos invisibles",
+      "venue": "Blanca Berlín",
+      "description": "Exposition de Bohnchang Koo.",
+      "date": "2026-10-24–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Sueños de animal, el sueño eterno",
+      "venue": "Blanca Berlín",
+      "description": "Exposition de Valentín Vallhonrat.",
+      "date": "2026-10-24–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Imagined people",
+      "venue": "Rafael Pérez Hernando",
+      "description": "Exposition de Simon Quadrat.",
+      "date": "2026-11-26–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Your garden has been empty for too long",
+      "venue": "Rafael Pérez Hernando",
+      "description": "Exposition de Galina Munroe.",
+      "date": "2026-11-26–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Manifestación / Representación",
+      "venue": "Fernando Pradilla",
+      "description": "Exposition de Albano Afonso.",
+      "date": "2026-11-26–2027-01-09",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "(*)",
+      "venue": "Madera 33 por Bombon y Crisis",
+      "description": "Exposition de Eva Fàbregas.",
+      "date": "2026-11-26–2027-02-20",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Errar las formas",
+      "venue": "carlier | gebauer",
+      "description": "Exposition de David Zink Yi.",
+      "date": "2026-11-27–2027-01-16",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Juego de Niõs",
+      "venue": "Pedro Cera",
+      "description": "Exposition de Gabriel Abrantes.",
+      "date": "2026-11-28–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "LA PHÝSIS DEL JARDÍN",
+      "venue": "Adora Calvo",
+      "description": "Exposition de María Bisbal.",
+      "date": "2026-11-28–2027-01-29",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "El Triunfo",
+      "venue": "La Caja Negra",
+      "description": "Exposition collective.",
+      "date": "2026-11-28–2027-02-13",
+      "url": "https://www.artemadrid.com/agenda/?date=1-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Socialites & Poodles",
+      "venue": "Albarrán Bourdais",
+      "description": "Exposition de Pedro Cabrita Reis.",
+      "date": "2027-01-09–2027-02-20",
+      "url": "https://www.artemadrid.com/agenda/?date=2-2027"
+    },
+    {
+      "city": "Madrid",
+      "category": "Expositions",
+      "title": "Reformulaciones",
+      "venue": "Casado Santapau",
+      "description": "Exposition de Alexandre Arrechea.",
+      "date": "2027-01-14–2027-03-14",
+      "url": "https://www.artemadrid.com/agenda/?date=2-2027"
+    },
+    {
+      "city": "Rome",
+      "title": "Nino Migliori. Codice Tempo",
+      "venue": "Museo Nazionale Romano - Palazzo Altemps",
+      "date": "2026-12-15–2027-02-28",
+      "description": "Photographies de Nino Migliori au palais Altemps.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/nino-migliori-codice-tempo"
+    },
+    {
+      "city": "Rome",
+      "title": "Callas e Pasolini: Medea il mito",
+      "venue": "Casa Pasolini",
+      "date": "2026-12-05–2027-02-07",
+      "description": "Le film Médée et la rencontre de Maria Callas avec Pier Paolo Pasolini.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/callas-e-pasolini-medea-il-mito"
+    },
+    {
+      "city": "Rome",
+      "title": "LUNA P’ART",
+      "venue": "Museo del Genio",
+      "date": "2026-12-05–2027-04-25",
+      "description": "Un parcours au musée du Génie.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/luna-p%E2%80%99art"
+    },
+    {
+      "city": "Rome",
+      "title": "Et in Arcadia ego. Goethe in dialogo con Guercino, Raffaello e Poerio",
+      "venue": "Casa di Goethe",
+      "date": "2026-12-04–2027-04-04",
+      "description": "Goethe dialogue avec Le Guerchin, Raphaël et Poerio.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/et-arcadia-ego-goethe-dialogo-con-guercino-raffaello-e-poerio"
+    },
+    {
+      "city": "Rome",
+      "title": "LAVINIA - Parte VII. Settimo gusto cachi e fave di cacao",
+      "venue": "Loggia dei Vini a Villa Borghese",
+      "date": "2026-12-03–2027-06-30",
+      "description": "Septième volet de Lavinia à la Villa Borghèse.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/lavinia-parte-vii-settimo-gusto-cachi-e-fave-di-cacao"
+    },
+    {
+      "city": "Rome",
+      "title": "Grandi Maestri della Fotografia - Martin Munkacsi (1896-1963)",
+      "venue": "Accademia d'Ungheria in Roma",
+      "date": "2026-11-26–2027-02-12",
+      "description": "Photographies de Martin Munkácsi, 1896–1963.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/grandi-maestri-della-fotografia-martin-munkacsi-1896-1963"
+    },
+    {
+      "city": "Rome",
+      "title": "Sensing the Future",
+      "venue": "MAXXI - Museo Nazionale delle Arti del XXI secolo",
+      "date": "2026-11-25–2027-01-31",
+      "description": "Regards sur le futur au MAXXI.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/sensing-future"
+    },
+    {
+      "city": "Rome",
+      "title": "Amazing Wonders",
+      "venue": "Forte Trionfale",
+      "date": "2026-11-20–2027-04-30",
+      "description": "Parcours au Forte Trionfale.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/amazing-wonders-0"
+    },
+    {
+      "city": "Rome",
+      "title": "Il Colosseo svelato. Architetti, antiquari e artisti a confronto nella Roma di Napoleone",
+      "venue": "Archivio di Stato di Roma",
+      "date": "2026-11-19–2027-01-15",
+      "description": "Le Colisée vu par les architectes, antiquaires et artistes sous Napoléon.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/il-colosseo-svelato-architetti-antiquari-e-artisti-confronto-nella-roma-di-napoleone"
+    },
+    {
+      "city": "Rome",
+      "title": "The Romantics",
+      "venue": "Von Buren Contemporary",
+      "date": "2026-11-15–2027-01-11",
+      "description": "Les romantiques chez Von Buren.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/romantics"
+    },
+    {
+      "city": "Rome",
+      "title": "Festoni (e una quasi mostra)",
+      "venue": "Peppo al Cosimato",
+      "date": "2026-12-16–2027-01-10",
+      "description": "Présentation au Peppo al Cosimato.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/festoni-e-una-quasi-mostra"
+    },
+    {
+      "city": "Rome",
+      "title": "La Divina Commedia tra mito e poesia. Le visioni di Ugo Attardi in mostra",
+      "venue": "Società Dante Alighieri",
+      "date": "2026-12-16–2027-06-16",
+      "description": "La Divine Comédie illustrée par Ugo Attardi.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/la-divina-commedia-tra-mito-e-poesia-le-visioni-di-ugo-attardi-mostra-presso-la-scuola"
+    },
+    {
+      "city": "Rome",
+      "title": "Entertainment Loop",
+      "venue": "PIAZZA DI S. MARIA IN TRASTEVERE, 1",
+      "date": "2026-12-15–2027-01-15",
+      "description": "Installation à Santa Maria in Trastevere.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/entertainment-loop"
+    },
+    {
+      "city": "Rome",
+      "title": "IILA: 60 anni di dialogo tra Italia, Europa e America Latina. La visione di Amintore Fanfani: relazioni, cooperazione e multilateralismo",
+      "venue": "Istituto Italo-Latino Americano - IILA",
+      "date": "2026-12-14–2027-01-30",
+      "description": "Soixante ans de relations entre Europe et Amérique latine.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/iila-60-anni-di-dialogo-tra-italia-europa-e-america-latina-la-visione-di-amintore-fanfani"
+    },
+    {
+      "city": "Rome",
+      "title": "Space Habitat, la mostra promossa da MIMIT e ASI",
+      "venue": "Palazzo Piacentini - Ministero delle Imprese e del Made in Italy",
+      "date": "2026-12-14–2027-01-22",
+      "description": "Un projet du ministère italien des Entreprises et de l’Agence spatiale italienne.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/space-habitat-la-mostra-promossa-da-mimit-e-asi"
+    },
+    {
+      "city": "Rome",
+      "title": "Ipogea Forma del Silenzio",
+      "venue": "Basilica dei Santi Bonifacio e Alessio all'Aventino",
+      "date": "2026-12-13–2027-01-07",
+      "description": "Dans la basilique de l’Aventin.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/ipogea-forma-del-silenzio"
+    },
+    {
+      "city": "Rome",
+      "title": "Piero Dorazio - \"Geometrie cromatiche\"",
+      "venue": "Galleria Lombardi",
+      "date": "2026-12-13–2027-01-23",
+      "description": "Les géométries chromatiques de Piero Dorazio.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/piero-dorazio-geometrie-cromatiche"
+    },
+    {
+      "city": "Rome",
+      "title": "VENT'ANNI - Maja Arte Contemporanea",
+      "venue": "Maja Arte Contemporanea",
+      "date": "2026-12-13–2027-02-13",
+      "description": "Vingt ans de la galerie Maja.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/ventanni-maja-arte-contemporanea"
+    },
+    {
+      "city": "Rome",
+      "title": "Continuum",
+      "venue": "Galleria Prencipe",
+      "date": "2026-12-12–2027-01-16",
+      "description": "Présentation à la galerie Prencipe.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/continuum"
+    },
+    {
+      "city": "Rome",
+      "title": "LEGHIAMOCI AL VILLAGGIO. Un’installazione collettiva a cura di Giorgia Rissone",
+      "venue": "Villaggio Olimpico",
+      "date": "2026-12-12–2027-01-06",
+      "description": "Installation collective sous la direction de Giorgia Rissone.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/leghiamoci-al-villaggio-un%E2%80%99installazione-collettiva-cura-di-giorgia-rissone"
+    },
+    {
+      "city": "Rome",
+      "title": "Mini minor: installazione collettiva",
+      "venue": "Studio Campo Boario",
+      "date": "2026-12-12–2027-02-28",
+      "description": "Installation collective au Studio Campo Boario.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/mini-minor-installazione-collettiva"
+    },
+    {
+      "city": "Rome",
+      "title": "Through Other People. Messengers from Harare",
+      "venue": "Black Liquid Art Gallery",
+      "date": "2026-12-12–2027-02-13",
+      "description": "Une exposition autour de Harare.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/through-other-people-messengers-harare"
+    },
+    {
+      "city": "Rome",
+      "title": "Navid Azimi Sajadi - The World Becoming",
+      "venue": "Galleria Mario Iannelli",
+      "date": "2026-12-11–2027-02-09",
+      "description": "Œuvres de Navid Azimi Sajadi.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/navid-azimi-sajadi-world-becoming"
+    },
+    {
+      "city": "Rome",
+      "title": "Terzo Paradiso Coppedè",
+      "venue": "PIAZZA MINCIO",
+      "date": "2026-12-11–2027-01-07",
+      "description": "Installation temporaire inspirée de Michelangelo Pistoletto.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/terzo-paradiso-copped%C3%A8"
+    },
+    {
+      "city": "Rome",
+      "title": "Voce e Specchio della Sanità Militare",
+      "venue": "Museo del Genio",
+      "date": "2026-12-11–2027-01-10",
+      "description": "Histoire de la médecine militaire.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/voce-e-specchio-della-sanit%C3%A0-militare-0"
+    },
+    {
+      "city": "Rome",
+      "title": "Alessandro Sciarroni. F.O.O.L._Falling Out of Love: 2007 – 2027",
+      "venue": "MACRO",
+      "date": "2026-12-10–2027-02-14",
+      "description": "Vingt ans de création, de 2007 à 2027.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/alessandro-sciarroni-foolfalling-out-love-2007-%E2%80%93-2027"
+    },
+    {
+      "city": "Rome",
+      "title": "Hao Liang. Italian Journey",
+      "venue": "Gagosian Gallery",
+      "date": "2026-12-10–2027-03-13",
+      "description": "Le voyage italien de Hao Liang.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/hao-liang-italian-journey"
+    },
+    {
+      "city": "Rome",
+      "title": "Martino Gamper & Francis Upritchard. Quasi familiare",
+      "venue": "MACRO",
+      "date": "2026-12-10–2027-05-02",
+      "description": "Un dialogue entre Martino Gamper et Francis Upritchard.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/martino-gamper-francis-upritchard-quasi-familiare"
+    },
+    {
+      "city": "Rome",
+      "title": "Ana Neifeld - To Bow with the Rainbow",
+      "venue": "Galleria Richter Fine Art",
+      "date": "2026-12-09–2027-01-30",
+      "description": "Exposition personnelle d’Ana Neifeld.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/ana-neifeld-bow-rainbow"
+    },
+    {
+      "city": "Rome",
+      "title": "Dal Baltico al Mediterraneo Mostra personale di Jan Incoronato",
+      "venue": "Galleria d'arte Triphè",
+      "date": "2027-01-07–2027-01-22",
+      "description": "Exposition personnelle de Jan Incoronato.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/dal-baltico-al-mediterraneo-mostra-personale-di-jan-incoronato"
+    },
+    {
+      "city": "Rome",
+      "title": "INTERFERENZE. Tracce coloniali a Roma",
+      "venue": "La Vaccheria - La Casa della Pop Art",
+      "date": "2027-01-08–2027-01-31",
+      "description": "Les traces coloniales dans la ville de Rome.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/interferenze-tracce-coloniali-roma"
+    },
+    {
+      "city": "Rome",
+      "title": "Sunao Ikegawa – Il mondo della Musa",
+      "venue": "Museo Fondazione Venanzo Crocetti",
+      "date": "2027-01-08–2027-01-23",
+      "description": "Le monde de la muse selon Sunao Ikegawa.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/sunao-ikegawa-%E2%80%93-il-mondo-della-musa"
+    },
+    {
+      "city": "Rome",
+      "title": "BRYAN ADAMS. MOSTRA #SHOTBYADAMS",
+      "venue": "WeGil",
+      "date": "2026-12-06–2027-01-04",
+      "description": "Photographies de Bryan Adams.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/bryan-adams-mostra-shotbyadams"
+    },
+    {
+      "city": "Rome",
+      "title": "Il vestito dell’anima",
+      "venue": "Casa Museo Boncompagni Ludovisi",
+      "date": "2026-12-06–2027-01-10",
+      "description": "Présentation à la maison-musée Boncompagni Ludovisi.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/il-vestito-dell%E2%80%99anima"
+    },
+    {
+      "city": "Rome",
+      "title": "NatAlea 2026 Mostra di Natale",
+      "venue": "Alea Contemporary Art",
+      "date": "2026-12-06–2027-01-09",
+      "description": "Exposition de Noël à la galerie Alea.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/natalea-2026-mostra-di-natale"
+    },
+    {
+      "city": "Rome",
+      "title": "TOC TOC. Bruno Munari 1945: dentro i libri!",
+      "venue": "Casina di Raffaello",
+      "date": "2026-12-05–2027-05-09",
+      "description": "Les livres de Bruno Munari, à découvrir en famille.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/toc-toc-bruno-munari-1945-dentro-i-libri"
+    },
+    {
+      "city": "Rome",
+      "title": "Tommaso Ragnisco - \"Antropolis – Fiori della conoscenza\"",
+      "venue": "Istituto Centrale per la Grafica - Gabinetto disegni e stampe e Calcografia",
+      "date": "2026-12-04–2027-02-07",
+      "description": "Sculptures, peintures, estampes et dessins de Tommaso Ragnisco.",
+      "category": "Expositions",
+      "url": "https://www.turismoroma.it/it/eventi/tommaso-ragnisco-antropolis-%E2%80%93-fiori-della-conoscenza"
+    },
+    {
+      "city": "Rome",
+      "venue": "Palazzo Esposizioni Roma",
+      "title": "Bruno Aller",
+      "date": "2026-12-17–2027-01-31",
+      "description": "Portraits dans la Sala Fontana, via Milano 13. Entrée libre.",
+      "category": "Expositions",
+      "url": "https://www.palazzoesposizioniroma.it/mostra/bruno-aller-ritratti-per-un-corteo-inattuale-a-roma"
+    },
+    {
+      "city": "Rome",
+      "venue": "Mattatoio Roma",
+      "title": "Adrian Tranquilli",
+      "date": "2026-11-11–2027-01-17",
+      "description": "Tomorrow Remember Yesterday.",
+      "category": "Expositions",
+      "url": "https://www.mattatoioroma.it/mostra/adrian-tranquilli-tomorrow-remember-yesterday"
+    },
+    {
+      "city": "Rome",
+      "venue": "Mattatoio Roma",
+      "title": "Futura umanità",
+      "date": "2026-11-20–2027-01-17",
+      "description": "Le mouvement des travailleuses et des travailleurs.",
+      "category": "Expositions",
+      "url": "https://www.mattatoioroma.it/mostra/futura-umanita-il-movimento-delle-lavoratrici-e-dei-lavoratori"
+    },
+    {
+      "city": "Rome",
+      "venue": "Museo Ebraico di Roma",
+      "title": "Io ricordo",
+      "date": "2026-12-01–2027-06-30",
+      "description": "Images et témoignages de la communauté juive de Libye.",
+      "category": "Expositions",
+      "url": "https://museoebraico.roma.it/even/io-ricordo-voci-e-immagini-della-libia-ebraica-scomparsa/"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Museo Reina Sofía",
+      "title": "Hannah Ryggen",
+      "date": "2027-03-17–2027-09-13",
+      "description": "Les tapisseries de l’artiste dialoguent avec la collection du musée.",
+      "category": "Expositions",
+      "url": "https://museoreinasofia.es/en/exhibition/history-doesnt-repeat-itself-it-does-rhyme-hannah-ryggen/"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Museo Nacional Thyssen-Bornemisza",
+      "title": "Wagner y su huella en la pintura",
+      "date": "2027-02-16–2027-05-23",
+      "description": "Une centaine d’œuvres inspirées des drames de Wagner. Mar.–dim. 10 h–19 h, samedi jusqu’à 23 h.",
+      "category": "Expositions",
+      "url": "https://www.museothyssen.org/exposiciones/wagner-su-huella-pintura"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Centro Cultural Nicolás Salmerón",
+      "title": "Teresa Berruguete · Tierra y agua",
+      "date": "2027-01-11–2027-01-31",
+      "description": "Paysages entre abstraction et figuration. Entrée libre.",
+      "category": "Expositions",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Deporte/Actividades-y-eventos/Exposicion-Tierra-y-agua-de-Teresa-Berruguete/?vgnextchannel=3f77efff228fe410VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=cbb7a17db4972a10VgnVCM100000891ecb1aRCRD"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Sala Juana Francés",
+      "title": "Belén Popular Tradicional",
+      "date": "2026-12-09–2027-01-09",
+      "description": "Crèche de l’association madrilène des créchistes. Lun.–ven. 9 h–14 h et 16 h–20 h, sam. 10 h–14 h.",
+      "category": "Expositions",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Espacio-Conde-Duque/Todas-las-actividades/Exposiciones-en-el-distrito-de-Tetuan/?vgnextchannel=ed9b0b1f979aa710VgnVCM1000001d4a900aRCRD&vgnextfmt=default&vgnextoid=4762273c8ff5e810VgnVCM1000001d4a900aRCRD"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Sala Pablo Serrano",
+      "title": "Leonel Fernandes Pires",
+      "date": "2026-12-09–2027-01-09",
+      "description": "Figurines et maquettes. Lun.–ven. 9 h–14 h et 16 h–20 h, sam. 10 h–14 h.",
+      "category": "Expositions",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Espacio-Conde-Duque/Todas-las-actividades/Exposiciones-en-el-distrito-de-Tetuan/?vgnextchannel=ed9b0b1f979aa710VgnVCM1000001d4a900aRCRD&vgnextfmt=default&vgnextoid=4762273c8ff5e810VgnVCM1000001d4a900aRCRD"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Centro Cultural Eduardo Úrculo",
+      "title": "La iconografía del Belén alrededor del mundo",
+      "date": "2026-12-17–2027-01-30",
+      "description": "Les crèches du monde. Lun.–sam. 9 h–21 h hors jours fériés.",
+      "category": "Expositions",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Espacio-Conde-Duque/Todas-las-actividades/Exposiciones-en-el-distrito-de-Tetuan/?vgnextchannel=ed9b0b1f979aa710VgnVCM1000001d4a900aRCRD&vgnextfmt=default&vgnextoid=4762273c8ff5e810VgnVCM1000001d4a900aRCRD"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Centro Sefarad-Israel",
+      "title": "Max Aub · El laberinto del siglo XX",
+      "date": "2026-10-26–2027-05-26",
+      "description": "Le XXᵉ siècle à travers l’écrivain Max Aub.",
+      "category": "Expositions",
+      "url": "https://www.esmadrid.com/agenda/max-aub-laberinto-siglo-xx-centro-sefarad-israel"
+    },
+    {
+      "city": "Madrid",
+      "venue": "Museo del Ferrocarril",
+      "title": "El tren de la vida",
+      "date": "2026-10-08–2027-01-10",
+      "description": "Le train au musée du chemin de fer.",
+      "category": "Expositions",
+      "url": "https://www.esmadrid.com/agenda/tren-vida-museo-ferrocarril"
+    },
+    {
+      "city": "Madrid",
+      "venue": "CentroCentro",
+      "title": "Juana González",
+      "date": "2026-10-22–2027-04-18",
+      "description": "La peinture de Juana González.",
+      "category": "Expositions",
+      "url": "https://www.esmadrid.com/en/whats-on/juana-gonzalez-unbridled-painting-centrocentro"
+    },
+    {
+      "city": "Madrid",
+      "venue": "CentroCentro",
+      "title": "Elena Jiménez",
+      "date": "2026-10-22–2027-04-18",
+      "description": "Les archives des femmes créatrices.",
+      "category": "Expositions",
+      "url": "https://www.esmadrid.com/en/whats-on/elena-jimenez-you-give-me-your-hands-archive-women-creators-centrocentro"
+    },
+    {
+      "city": "Madrid",
+      "venue": "La Casa Encendida",
+      "title": "Piedra de toque",
+      "date": "2026-10-09–2027-03-07",
+      "description": "Exposition de Cristina Garrido.",
+      "category": "Expositions",
+      "url": "https://www.esmadrid.com/agenda/piedra-toque-cristina-garrido-casa-encendida"
     }
   ]
 }
